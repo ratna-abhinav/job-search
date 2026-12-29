@@ -57,12 +57,13 @@ export async function triageJobs(
       });
       out.push(...results);
       opts.onBatch?.(results);
-    } catch {
+    } catch (err) {
       // Fail open: a broken triage must not cost the candidate a role.
+      const cause = (err instanceof Error ? err.message : String(err)).replace(/\s+/g, " ").slice(0, 160);
       const results: TriageResult[] = batch.map((job) => ({
         key: job.key,
         worthEvaluating: true,
-        reason: "triage failed — promoted to evaluation",
+        reason: `triage failed (${cause}) — promoted to evaluation`,
         confidence: 0,
       }));
       out.push(...results);

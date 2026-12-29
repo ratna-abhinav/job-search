@@ -217,8 +217,9 @@ is byte-identical (the timestamp is preserved), so CI **fails** only when
 
 ## 4. LLM calls per run
 
-Provider chain, in order: **Gemini → Groq → OpenRouter**. If a call fails on
-one, the next is tried; **no call is ever unrecoverable**.
+Provider chain, in order: **Gemini → Groq → OpenRouter**. Each provider gets
+one retry (a transient 503/429 is retried on the same provider before the
+chain moves on); **no call is ever unrecoverable**.
 
 **Typical run (~120 jobs, `MAX_LLM_JOBS_PER_RUN=120`):**
 
@@ -243,9 +244,11 @@ Free-tier quotas for `gemini-2.5-flash-lite` / `gemini-2.5-flash` are per-minute
 10 RPM free tier. Two runs a day at ~40–95 calls/day stays well inside a typical
 free tier's daily cap; confirm Google's current numbers before relying on it.
 
-**Overflow protection.** If you exceed a daily cap, `Llm.object` retries once on
-the next provider in the chain (Groq → OpenRouter); if all fail, the agent
-**fails open**. Worst case you lose a run's filtering, not the run.
+**Overflow protection.** A failed or malformed call is retried once on the
+**same provider** first (Gemini free-tier 503/429 spikes are transient), then
+falls through the chain (Groq → OpenRouter); if all fail, the agent
+**fails open** — and the digest/audit records *why*, so a provider outage is
+diagnosable from the email. Worst case you lose a run's filtering, not the run.
 
 **With no LLM key at all**, the app still runs: `triage` promotes everything,
 `evaluate` returns `needs_review`, and the digest clearly says it's heuristic
@@ -293,8 +296,10 @@ of the JD. The verdict never influences anything outside the digest.
 `gemini-2.5-flash-lite`, evaluation and deep-dive `gemini-2.5-flash`, both
 env-overridable (`GEMINI_TRIAGE_MODEL`, `GEMINI_EVAL_MODEL`). The Gemini model
 overrides apply only to Gemini; if a call falls back, Groq uses
-`llama-3.3-70b-versatile` and OpenRouter uses `google/gemini-2.0-flash-001`
-(both set in `src/llm/client.ts` → `buildProviders`).
+`llama-3.3-70b-versatile` and OpenRouter uses `nvidia/nemotron-3.5-lightning`
+(both set in `src/llm/client.ts` → `buildProviders`; the OpenRouter model is
+`OPENROUTER_MODEL`-overridable — the catalog rotates, so check
+https://openrouter.ai/models if it 404s).
 
 ---
 
@@ -373,7 +378,7 @@ CI uses repository secrets.
 ## 8. Tests
 
 ```bash
-npm test          # 162 tests
+npm test          # 165 tests
 npm run typecheck
 npm run build
 ```

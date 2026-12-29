@@ -50,26 +50,62 @@ describe("Llm provider fallback", () => {
     openrouterKey: "o-key",
     triageModel: "gemini-2.5-flash-lite",
     evalModel: "gemini-2.5-flash",
+    openrouterModel: "google/gemma-4-31b-it:free",
     concurrency: 1,
     minIntervalMs: 0,
   };
 
+  const geminiOk = (text = '{"ok":true}') =>
+    new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text }] } }] }), { status: 200 });
+
   it("sends the caller's Gemini model override to Gemini", async () => {
-    const seen: Array<{ url: string; body: Record<string, unknown> }> = [];
+    const seen: string[] = [];
     const llm = new Llm(cfg, {
       sleep: async () => {},
-      fetchImpl: async (input, init) => {
-        seen.push({ url: String(input), body: JSON.parse(String(init?.body)) });
-        return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: '{"ok":true}' }] } }] }), { status: 200 });
+      fetchImpl: async (input) => {
+        seen.push(String(input));
+        return geminiOk();
       },
     });
     const out = await llm.object(z.object({ ok: z.boolean() }), { system: "s", user: "u", model: cfg.evalModel });
     expect(out).toEqual({ ok: true });
     expect(seen).toHaveLength(1);
-    expect(seen[0]!.url).toContain("/models/gemini-2.5-flash:generateContent");
+    expect(seen[0]).toContain("/models/gemini-2.5-flash:generateContent");
   });
 
-  it("uses the fallback provider's own model when Gemini fails", async () => {
+  it("retries a transient provider error on the same provider before falling back", async () => {
+    const seen: string[] = [];
+    const llm = new Llm(cfg, {
+      sleep: async () => {},
+      fetchImpl: async (input) => {
+        seen.push(String(input));
+        // First call: transient 503 "high demand"; second: success.
+        return seen.length === 1 ? new Response("overloaded", { status: 503 }) : geminiOk();
+      },
+    });
+    const out = await llm.object(z.object({ ok: z.boolean() }), { system: "s", user: "u", model: cfg.evalModel });
+    expect(out).toEqual({ ok: true });
+    expect(seen).toHaveLength(2);
+    expect(seen.every((u) => u.includes("generativelanguage.googleapis.com"))).toBe(true);
+  });
+
+  it("retries a schema mismatch on the same provider with feedback", async () => {
+    const seen: Array<{ url: string; body: Record<string, unknown> }> = [];
+    const llm = new Llm(cfg, {
+      sleep: async () => {},
+      fetchImpl: async (input, init) => {
+        seen.push({ url: String(input), body: JSON.parse(String(init?.body)) });
+        return seen.length === 1 ? geminiOk("not json at all") : geminiOk();
+      },
+    });
+    const out = await llm.object(z.object({ ok: z.boolean() }), { system: "s", user: "u" });
+    expect(out).toEqual({ ok: true });
+    expect(seen).toHaveLength(2);
+    expect(seen.every((r) => r.url.includes("generativelanguage.googleapis.com"))).toBe(true);
+    expect(JSON.stringify(seen[1]!.body.contents)).toContain("Your previous response was invalid");
+  });
+
+  it("uses the fallback provider's own model when its provider keeps failing", async () => {
     const seen: Array<{ url: string; body: Record<string, unknown> }> = [];
     const llm = new Llm(cfg, {
       sleep: async () => {},
@@ -83,9 +119,28 @@ describe("Llm provider fallback", () => {
     });
     const out = await llm.object(z.object({ ok: z.boolean() }), { system: "s", user: "u", model: cfg.triageModel });
     expect(out).toEqual({ ok: true });
-    expect(seen).toHaveLength(2);
-    expect(seen[1]!.url).toContain("api.groq.com");
-    expect(seen[1]!.body.model).toBe("llama-3.3-70b-versatile");
+    // Gemini is tried twice (per-provider retry), then Groq rescues the call.
+    expect(seen).toHaveLength(3);
+    expect(seen.slice(0, 2).every((r) => r.url.includes("generativelanguage.googleapis.com"))).toBe(true);
+    expect(seen[2]!.url).toContain("api.groq.com");
+    expect(seen[2]!.body.model).toBe("llama-3.3-70b-versatile");
+  });
+
+  it("sends the configured OpenRouter model, not the Gemini model", async () => {
+    const seen: Array<{ url: string; body: Record<string, unknown> }> = [];
+    const llm = new Llm(
+      { ...cfg, geminiKey: undefined, groqKey: undefined, provider: "openrouter" },
+      {
+        sleep: async () => {},
+        fetchImpl: async (input, init) => {
+          seen.push({ url: String(input), body: JSON.parse(String(init?.body)) });
+          return new Response(JSON.stringify({ choices: [{ message: { content: '{"ok":true}' } }] }), { status: 200 });
+        },
+      },
+    );
+    const out = await llm.object(z.object({ ok: z.boolean() }), { system: "s", user: "u", model: cfg.evalModel });
+    expect(out).toEqual({ ok: true });
+    expect(seen[0]!.body.model).toBe("google/gemma-4-31b-it:free");
   });
 });
 

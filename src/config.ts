@@ -83,6 +83,7 @@ export interface Settings {
     openrouterKey?: string;
     triageModel: string;
     evalModel: string;
+    openrouterModel: string;
     concurrency: number;
     minIntervalMs: number;
   };
@@ -107,6 +108,11 @@ export function loadSettings(env: NodeJS.ProcessEnv = process.env): Settings {
       openrouterKey: env.OPENROUTER_API_KEY || undefined,
       triageModel: env.GEMINI_TRIAGE_MODEL || "gemini-2.5-flash-lite",
       evalModel: env.GEMINI_EVAL_MODEL || "gemini-2.5-flash",
+      // OpenRouter's catalog rotates; check https://openrouter.ai/models if the
+      // fallback stops working (a 404 "no provider serves this model" error).
+      // Chosen from the free tier that does NOT ride Google's upstream, so a
+      // Google-side outage doesn't throttle the fallback too.
+      openrouterModel: env.OPENROUTER_MODEL || "nvidia/nemotron-3.5-lightning",
       concurrency: num(env.LLM_CONCURRENCY, 2),
       minIntervalMs: num(env.LLM_MIN_INTERVAL_MS, 6000),
     },

@@ -78,48 +78,54 @@ export class Llm {
   async object<T>(schema: z.ZodType<T>, opts: LlmCallOptions): Promise<T> {
     const retries = opts.maxValidationRetries ?? 1;
     let lastError: unknown;
-    let user = opts.user;
 
-    for (let attempt = 0; attempt <= retries; attempt++) {
-      const provider = this.providers[Math.min(attempt, this.providers.length - 1)]!;
+    // Providers are tried in order. Each gets `retries + 1` attempts so that a
+    // transient provider error (Gemini free-tier 429/503 "high demand") is
+    // retried on the SAME provider before falling through — a 503 spike is
+    // far more likely to clear in a few seconds than a schema-mismatch is to
+    // be fixed by a different provider.
+    for (const provider of this.providers) {
       // Per-call models are Gemini model names (GEMINI_TRIAGE_MODEL /
       // GEMINI_EVAL_MODEL). A fallback provider must use its own model, or the
       // request fails with "model not found" on the very provider that was
       // supposed to rescue the call.
       const model = provider.name === "gemini" ? (opts.model ?? provider.model) : provider.model;
+      let user = opts.user;
 
-      try {
-        await this.acquire();
-        const started = Date.now();
-        const { text, tokensIn, tokensOut } = await provider.call({
-          system: opts.system,
-          user,
-          model,
-          schema,
-          temperature: opts.temperature ?? 0,
-        });
-        this.usage.calls++;
-        this.usage.tokensIn += tokensIn;
-        this.usage.tokensOut += tokensOut;
-        this.log(`llm ${provider.name}/${model} ok`, { ms: Date.now() - started, tokensIn, tokensOut });
+      for (let attempt = 0; attempt <= retries; attempt++) {
+        try {
+          await this.acquire();
+          const started = Date.now();
+          const { text, tokensIn, tokensOut } = await provider.call({
+            system: opts.system,
+            user,
+            model,
+            schema,
+            temperature: opts.temperature ?? 0,
+          });
+          this.usage.calls++;
+          this.usage.tokensIn += tokensIn;
+          this.usage.tokensOut += tokensOut;
+          this.log(`llm ${provider.name}/${model} ok`, { ms: Date.now() - started, tokensIn, tokensOut });
 
-        const parsed = schema.safeParse(extractJson(text));
-        if (parsed.success) return parsed.data;
+          const parsed = schema.safeParse(extractJson(text));
+          if (parsed.success) return parsed.data;
 
-        lastError = parsed.error;
-        this.usage.failures++;
-        this.log(`llm schema mismatch (attempt ${attempt + 1}): ${parsed.error.issues[0]?.message ?? "invalid"}`);
-        user = `${opts.user}\n\nYour previous response was invalid: ${JSON.stringify(parsed.error.issues.slice(0, 4))}. Return JSON that matches the schema exactly.`;
-      } catch (err) {
-        lastError = err;
-        this.usage.failures++;
-        this.log(`llm provider error (${provider.name}): ${err instanceof Error ? err.message : String(err)}`);
-      } finally {
-        this.release();
+          lastError = parsed.error;
+          this.usage.failures++;
+          this.log(`llm schema mismatch (${provider.name}, attempt ${attempt + 1}): ${parsed.error.issues[0]?.message ?? "invalid"}`);
+          user = `${user}\n\nYour previous response was invalid: ${JSON.stringify(parsed.error.issues.slice(0, 4))}. Return JSON that matches the schema exactly.`;
+        } catch (err) {
+          lastError = err;
+          this.usage.failures++;
+          this.log(`llm provider error (${provider.name}/${model}, attempt ${attempt + 1}): ${err instanceof Error ? err.message : String(err)}`);
+        } finally {
+          this.release();
+        }
       }
     }
 
-    throw new Error(`LLM call failed after ${retries + 1} attempts: ${lastError instanceof Error ? lastError.message : String(lastError)}`);
+    throw new Error(`LLM call failed after trying ${this.providers.length} provider(s): ${lastError instanceof Error ? lastError.message : String(lastError)}`);
   }
 
   private async acquire(): Promise<void> {
@@ -146,7 +152,7 @@ function buildProviders(cfg: Settings["llm"], fetchImpl: typeof fetch): Provider
   if (cfg.geminiKey) out.push(geminiProvider(cfg.geminiKey, cfg.triageModel, fetchImpl));
   if (cfg.groqKey) out.push(openAiCompatible("groq", cfg.groqKey, "https://api.groq.com/openai/v1", "llama-3.3-70b-versatile", fetchImpl));
   if (cfg.openrouterKey) {
-    out.push(openAiCompatible("openrouter", cfg.openrouterKey, "https://openrouter.ai/api/v1", "google/gemini-2.0-flash-001", fetchImpl));
+    out.push(openAiCompatible("openrouter", cfg.openrouterKey, "https://openrouter.ai/api/v1", cfg.openrouterModel, fetchImpl));
   }
   // Prefer the configured provider first.
   const preferred = cfg.provider;

@@ -61,12 +61,13 @@ export async function deepDiveJobs(
       });
       out.push(...results);
       opts.onBatch?.(results);
-    } catch {
+    } catch (err) {
+      const cause = (err instanceof Error ? err.message : String(err)).replace(/\s+/g, " ").slice(0, 160);
       const results: DeepDive[] = batch.map(({ job }) => ({
         key: job.key,
         stillOpen: true,
         indiaEligible: "unclear" as const,
-        notes: "verification failed — treated as open",
+        notes: `verification failed (${cause}) — treated as open`,
       }));
       out.push(...results);
       opts.onBatch?.(results);

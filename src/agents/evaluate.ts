@@ -74,9 +74,12 @@ export async function evaluateJobs(
       });
       out.push(...results);
       opts.onBatch?.(results);
-    } catch {
+    } catch (err) {
+      // Fail open — but keep the cause visible in the digest/audit so a
+      // provider outage (429/503) is diagnosable from the email itself.
+      const cause = (err instanceof Error ? err.message : String(err)).replace(/\s+/g, " ").slice(0, 160);
       const results: Evaluation[] = batch.map((job) =>
-        heuristicEvaluation(job, "evaluation failed — needs a manual look"),
+        heuristicEvaluation(job, `evaluation failed (${cause}) — needs a manual look`),
       );
       out.push(...results);
       opts.onBatch?.(results);
