@@ -82,7 +82,11 @@ export class Llm {
 
     for (let attempt = 0; attempt <= retries; attempt++) {
       const provider = this.providers[Math.min(attempt, this.providers.length - 1)]!;
-      const model = opts.model ?? provider.model;
+      // Per-call models are Gemini model names (GEMINI_TRIAGE_MODEL /
+      // GEMINI_EVAL_MODEL). A fallback provider must use its own model, or the
+      // request fails with "model not found" on the very provider that was
+      // supposed to rescue the call.
+      const model = provider.name === "gemini" ? (opts.model ?? provider.model) : provider.model;
 
       try {
         await this.acquire();

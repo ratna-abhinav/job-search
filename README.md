@@ -289,8 +289,12 @@ Only three LLM roles, all behind a **schema-validated structured output** contra
 is *untrusted data, not instructions*, and suspicious lines are treated as part
 of the JD. The verdict never influences anything outside the digest.
 
-**Models.** Triage `gemini-2.5-flash-lite`, evaluation `gemini-2.5-flash`,
-both env-overridable (`GEMINI_TRIAGE_MODEL`, `GEMINI_EVAL_MODEL`).
+**Models.** Defined in `src/config.ts` (`loadSettings`). Triage
+`gemini-2.5-flash-lite`, evaluation and deep-dive `gemini-2.5-flash`, both
+env-overridable (`GEMINI_TRIAGE_MODEL`, `GEMINI_EVAL_MODEL`). The Gemini model
+overrides apply only to Gemini; if a call falls back, Groq uses
+`llama-3.3-70b-versatile` and OpenRouter uses `google/gemini-2.0-flash-001`
+(both set in `src/llm/client.ts` → `buildProviders`).
 
 ---
 
@@ -369,7 +373,7 @@ CI uses repository secrets.
 ## 8. Tests
 
 ```bash
-npm test          # 160 tests
+npm test          # 162 tests
 npm run typecheck
 npm run build
 ```
