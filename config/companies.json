@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "companies": [
+    { "company": "Stripe", "ats": "greenhouse", "slug": "stripe", "tier": "api" },
+    { "company": "Databricks", "ats": "greenhouse", "slug": "databricks", "tier": "api" },
+    { "company": "Airbnb", "ats": "greenhouse", "slug": "airbnb", "tier": "api" },
+    { "company": "Rubrik", "ats": "greenhouse", "slug": "rubrik", "tier": "api" },
+    { "company": "Tower Research Capital", "ats": "greenhouse", "slug": "towerresearchcapital", "tier": "api" },
+    { "company": "Glean", "ats": "greenhouse", "slug": "gleanwork", "tier": "api" },
+    { "company": "WorldQuant", "ats": "greenhouse", "slug": "worldquant", "tier": "api" },
+    { "company": "Groww", "ats": "greenhouse", "slug": "groww", "tier": "api", "note": "verified extra (not on target list)" },
+    { "company": "Slice", "ats": "greenhouse", "slug": "slice", "tier": "api", "note": "verified extra (not on target list)" },
+
+    { "company": "Spotify", "ats": "lever", "slug": "spotify", "tier": "api" },
+    { "company": "CRED", "ats": "lever", "slug": "cred", "tier": "api" },
+    { "company": "Meesho", "ats": "lever", "slug": "meesho", "tier": "api", "note": "verified extra (not on target list)" },
+    { "company": "Zeta", "ats": "lever", "slug": "zeta", "tier": "api", "note": "verified extra (not on target list)" },
+    { "company": "Mindtickle", "ats": "lever", "slug": "mindtickle", "tier": "api", "note": "verified extra (not on target list)" },
+    { "company": "Freshworks", "ats": "lever", "slug": "freshworks", "tier": "api" },
+
+    { "company": "Notion", "ats": "ashby", "slug": "notion", "tier": "api" },
+    { "company": "Sarvam AI", "ats": "ashby", "slug": "sarvam", "tier": "api", "note": "verified extra (not on target list)" },
+    { "company": "Atlan", "ats": "ashby", "slug": "atlan", "tier": "api", "note": "verified extra (not on target list)" },
+
+    { "company": "Salesforce", "ats": "workday", "tenant": "salesforce", "site": "External_Career_Site", "wd": "wd12", "tier": "api" },
+    { "company": "Amazon", "ats": "amazon", "tier": "api" },
+    { "company": "Atlassian", "ats": "icims", "baseUrl": "https://www.atlassian.com/endpoint/careers/listings", "tier": "api" },
+
+    { "company": "Google", "ats": "html", "extractor": "google", "baseUrl": "https://www.google.com/about/careers/applications/jobs/results/?location=India", "tier": "best_effort", "note": "reads the AF_initDataCallback payload embedded in the results page" },
+    { "company": "Microsoft", "ats": "html", "extractor": "microsoft", "baseUrl": "https://jobs.careers.microsoft.com/global/en/search?lc=India", "tier": "unverified", "note": "client-rendered Eightfold app — needs a headless browser" },
+    { "company": "Meta", "ats": "html", "extractor": "meta", "baseUrl": "https://www.metacareers.com/jobs", "tier": "unverified", "note": "GraphQL behind bot detection — needs a headless browser" },
+    { "company": "Uber", "ats": "html", "extractor": "uber", "baseUrl": "https://www.uber.com/global/en/careers/list/", "tier": "unverified", "note": "Cloudflare challenge — needs a headless browser or proxy" },
+    { "company": "DE Shaw", "ats": "html", "extractor": "deshaw", "baseUrl": "https://www.deshawindia.com/careers", "tier": "best_effort", "note": "reads the Next.js __NEXT_DATA__ payload" },
+
+    { "company": "Apple", "ats": "unknown", "tier": "unverified", "note": "jobs.apple.com uses a private search API — needs its own adapter" },
+    { "company": "LinkedIn", "ats": "unknown", "tier": "unverified", "note": "no public board API" },
+    { "company": "Postman", "ats": "unknown", "tier": "unverified", "note": "run --discover to locate the ATS" },
+    { "company": "Rippling", "ats": "unknown", "tier": "unverified", "note": "run --discover to locate the ATS" },
+    { "company": "Nutanix", "ats": "unknown", "tier": "unverified", "note": "workday tenant/site not yet identified" },
+    { "company": "Zomato", "ats": "unknown", "tier": "unverified", "note": "custom careers site" },
+    { "company": "Emergent", "ats": "unknown", "tier": "unverified", "note": "run --discover to locate the ATS" },
+    { "company": "Wayfair", "ats": "unknown", "tier": "unverified", "note": "workday tenant/site not yet identified" },
+    { "company": "EightfoldAI", "ats": "unknown", "tier": "unverified", "note": "run --discover to locate the ATS" },
+    { "company": "LG Ad Solutions", "ats": "unknown", "tier": "unverified", "note": "run --discover to locate the ATS" },
+    { "company": "Graviton", "ats": "unknown", "tier": "unverified", "note": "custom careers site" },
+    { "company": "NK Securities", "ats": "unknown", "tier": "unverified", "note": "custom careers site" },
+    { "company": "Alphagrep", "ats": "unknown", "tier": "unverified", "note": "custom careers site" },
+    { "company": "Kivi Capital", "ats": "unknown", "tier": "unverified", "note": "TLS certificate issue on site" },
+    { "company": "SquarePoint", "ats": "unknown", "tier": "unverified", "note": "custom careers site" }
+  ]
+}

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.local
+coverage/
+*.log
+
+# Run artifacts. state.json and evaluations.jsonl ARE committed on purpose —
+# they are the dedupe memory that keeps each run cheap. Digests are not.
+data/cache/
+data/tmp/
+data/digest-*.html

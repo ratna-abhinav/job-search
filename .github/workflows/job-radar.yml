@@ -1,0 +1,103 @@
+name: Job Radar
+
+# Two runs a day, 09:00 and 18:00 IST.
+#   30 3 * * *   -> 09:00 IST
+#   30 12 * * *  -> 18:00 IST
+on:
+  schedule:
+    - cron: "30 3 * * *"
+    - cron: "30 12 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Render the digest without sending email"
+        type: boolean
+        default: false
+      only:
+        description: "Limit to one company (substring match)"
+        type: string
+        default: ""
+
+# Never let two runs overlap: the second would read state the first is writing.
+concurrency:
+  group: job-radar
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck and test
+        run: |
+          npm run typecheck
+          npm test
+
+      - name: Check the profile is up to date
+        # About Me.md is the source of truth. If it changed without a rebuild,
+        # the brief the LLM sees would silently go stale.
+        run: |
+          npm run profile:build
+          if ! git diff --quiet -- config/profile.json config/profile.brief.md; then
+            echo "::error::About Me.md changed but config/profile.json was not rebuilt."
+            echo "Run 'npm run profile:build' locally and commit the result."
+            git --no-pager diff -- config/profile.json config/profile.brief.md | head -40
+            exit 1
+          fi
+
+      - name: Run the radar
+        env:
+          ALERT_TO: ${{ secrets.ALERT_TO }}
+          ALERT_FROM: ${{ secrets.ALERT_FROM }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'gemini' }}
+          GOOGLE_GENERATIVE_AI_API_KEY: ${{ secrets.GOOGLE_GENERATIVE_AI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          MAX_LLM_JOBS_PER_RUN: ${{ vars.MAX_LLM_JOBS_PER_RUN || '120' }}
+        run: |
+          args=""
+          if [ "${{ inputs.dry_run }}" = "true" ]; then args="$args --dry-run"; fi
+          if [ -n "${{ inputs.only }}" ]; then args="$args --only ${{ inputs.only }}"; fi
+          npm run radar -- $args
+
+      - name: Persist state
+        # state.json is the dedupe memory. Committing it is what makes the next
+        # run cheap instead of re-reading every posting.
+        run: |
+          git config user.name "job-radar[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # -A on the data/ directory tolerates the first run (or a dry run),
+          # when state.json / evaluations.jsonl do not exist yet.
+          git add -A -- data config/companies.json
+          if git diff --cached --quiet; then
+            echo "no state change"
+          else
+            git commit -m "chore: radar run $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+            git push
+          fi
+
+      - name: Upload digest
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: digest-${{ github.run_id }}
+          path: data/digest-*.html
+          if-no-files-found: ignore
+          retention-days: 7
