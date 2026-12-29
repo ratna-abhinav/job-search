@@ -1,0 +1,1245 @@
+{
+  "version": 2,
+  "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+  "promptVersion": "eval-v1",
+  "alerted": {
+    "Amazon:amazon:10638403": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "strong_match",
+      "score": 90
+    },
+    "Amazon:amazon:10637187": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "strong_match",
+      "score": 88
+    },
+    "Amazon:amazon:10636965": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "match",
+      "score": 75
+    },
+    "Amazon:amazon:10637186": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "match",
+      "score": 75
+    },
+    "Amazon:amazon:10636304": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "match",
+      "score": 75
+    },
+    "Amazon:amazon:10635463": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "match",
+      "score": 65
+    },
+    "Sarvam AI:ashby:ea60e03a-dc05-4fe3-818e-f94f98404e19": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "stretch",
+      "score": 55
+    },
+    "Amazon:amazon:10636714": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "stretch",
+      "score": 55
+    },
+    "Amazon:amazon:10634469": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "stretch",
+      "score": 55
+    },
+    "Amazon:amazon:10637091": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "stretch",
+      "score": 50
+    },
+    "Amazon:amazon:10636320": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "stretch",
+      "score": 45
+    },
+    "Salesforce:workday:/job/India---Bangalore/Software-Engineering-LMTS_JR338174": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 30
+    },
+    "Salesforce:workday:/job/India---Hyderabad/Software-Engineering--MTS--Backend---Infra-_JR350272": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 30
+    },
+    "Amazon:amazon:10637635": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Amazon:amazon:10638317": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 25
+    },
+    "Amazon:amazon:10638321": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Sarvam AI:ashby:c2e2e658-aa79-4805-a5ca-b33b9092b75b": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 30
+    },
+    "Amazon:amazon:10635021": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Amazon:amazon:10637688": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 25
+    },
+    "Amazon:amazon:10637798": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 25
+    },
+    "Amazon:amazon:10637819": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Amazon:amazon:10638230": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 30
+    },
+    "Amazon:amazon:10637650": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Amazon:amazon:10637651": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Amazon:amazon:10637652": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Amazon:amazon:10632684": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Amazon:amazon:10637633": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Apple:apple:200702178": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Apple:apple:200701540": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 25
+    },
+    "Apple:apple:200692400": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 30
+    },
+    "Amazon:amazon:10628285": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 30
+    },
+    "Amazon:amazon:10637288": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Amazon:amazon:10637303": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Rubrik:greenhouse:8486849": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 25
+    },
+    "Rubrik:greenhouse:8486852": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 25
+    },
+    "Google:google:120522526093648582": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Databricks:greenhouse:8874900002": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 30
+    },
+    "Amazon:amazon:10632612": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 25
+    },
+    "Amazon:amazon:10633295": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Amazon:amazon:10634076": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Amazon:amazon:10635003": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 30
+    },
+    "Amazon:amazon:10636331": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Amazon:amazon:10636332": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Amazon:amazon:10636334": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 30
+    },
+    "Amazon:amazon:10636344": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Amazon:amazon:10636356": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Amazon:amazon:10636525": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Amazon:amazon:10636597": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Amazon:amazon:10636916": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Apple:apple:200701643": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Apple:apple:200702422": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 25
+    },
+    "Amazon:amazon:10634994": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Amazon:amazon:10635014": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Amazon:amazon:10635015": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 30
+    },
+    "Amazon:amazon:10635052": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 25
+    },
+    "Amazon:amazon:10635061": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Amazon:amazon:10635076": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 25
+    },
+    "Amazon:amazon:10635078": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 25
+    },
+    "Amazon:amazon:10635086": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 30
+    },
+    "Amazon:amazon:10635089": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Amazon:amazon:10635113": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Amazon:amazon:10635114": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    },
+    "Amazon:amazon:10635115": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "verdict": "needs_review",
+      "score": 20
+    }
+  },
+  "evaluated": {
+    "Salesforce:workday:/job/India---Bangalore/Software-Engineering-LMTS_JR338174": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "4591a512f511a44738ed3585c6bd2ccce474e9633b383e9404bb4d280b83a921",
+      "jdHash": "8a7f31ebc45c9fa00c8ce486ef2e9a37dc779a843bacf782d90ccc4679505203",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Salesforce:workday:/job/India---Hyderabad/Software-Engineering--MTS--Backend---Infra-_JR350272": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "3ca35a4d5153923a92df7bf588f474eb2ea8f119ac3350eda4186431ae168016",
+      "jdHash": "d3cc91dbfc18798788d2132cd78d7245e7c666e276f9b7623141826d33276464",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10637635": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "4fb49b54fa65e501c872dad56f08b37b42b4d6d2d4c70adf214108742787ba89",
+      "jdHash": "f6e345f687d734a7742cef15666177de80c05c30991dad3719edfec558443576",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10638317": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "f7409bd6ea8dda8b788dd72b2b95bf978069d426d31a63751744d14d7f6e22ef",
+      "jdHash": "71c9895b115c10b61dcc1e3e1c1224613a96ee92833b675b1ce362250c34d84d",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10638321": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "488566f7e00f6f6baf29939c8e42048349884b82e076c40e7e957a92c4f34d2b",
+      "jdHash": "637443997acc0ba77cd90339d8197017923f3e65975eec7e31eae3b6e36424d9",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10638346": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "af1d40afe85b767082934f158084aadf705ec678a2d8b586700908517053c447",
+      "jdHash": "b839d86556693289400148cb321604abc498eb47261e5b87d4d1da75e834e0ee",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10638348": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "48e007ef3d8f635e8c58044a6a6200d172e550cc9993d2e49c8752e7f86b6512",
+      "jdHash": "a4a6b2dfea7c44b2b38fa1dc1a672266b27c8a35c3bc8333262621fa2130b9e4",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10638403": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "c68a0a8fcd39b1ff925b39401abc0ccd32c93daadcca6e4da1c63e565fe69234",
+      "jdHash": "e78d0ac4f2d579514f9c52974027c3c90b27a9c0ce0d110f454eab5193ab3bf5",
+      "verdict": "strong_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Meesho:lever:cbc9971c-64e0-4a4c-89e1-1734b2565c91": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "d4a7f6f44c6e6d98266d525fb7ce29b1f2d937c2df748d36961a5b7c0b4764c2",
+      "jdHash": "a583b358e71cd0a1855dd6035efe7e2481331f0bbf237f6a6099e8c39bf32577",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Sarvam AI:ashby:ea60e03a-dc05-4fe3-818e-f94f98404e19": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "25760127eb811a7c42a652030090110348a58a2dbd8e33b7654e8e8d72baa2b7",
+      "jdHash": "97fffe6795db1e8b5473f016760ba842f859c10d63efe327d87faea5c8cdba54",
+      "verdict": "stretch",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Sarvam AI:ashby:c2e2e658-aa79-4805-a5ca-b33b9092b75b": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "d317e27dc27de4019ee43cc11ea358ad27ee93a4f31501a7cd4644625a768b87",
+      "jdHash": "12a7f02db01eb100fcdbf7b9db9ce93b4f3178212bee487c144523d6ad0d8c8c",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10635021": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "6df12e3bd3e9d18e1f65b9218cf04d95fdde376ed9c29c6d61634e6cb27a56e0",
+      "jdHash": "cc4759882ef0e914270fecca78c846257b972f5f1eea1afc1c6bbf020c242c92",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10637688": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "9d261a4c079ca04956e880a8751eff069ebc1df700ee456925f36a8d51788113",
+      "jdHash": "29ad3a658a43a65ca9f3020d7ec64b083613028987d7b2f7069563078a039f46",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10637798": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "c2495aebb84178424bffd94d9cab270175eb2223308b26394609ba2271cdda2f",
+      "jdHash": "71f00297a858edcfa18737b75973c8c65de509fe27947070098a0c33f471972b",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10637819": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "270d91624ec411687788acfbd2bf34cdb8daff112869528df957b5853af5fc3b",
+      "jdHash": "063ab55957a9f05217d62bd9d7b31ddc6ce1c70e4eec54dfc349808398061845",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10638230": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "3494915783ed0b5dcb984d298e1724c690685df7022fdfdad8ac772d0c7747a2",
+      "jdHash": "6b07bb093d897f108aa20f7ce5855e767d8e3dddc4b087cda379cf7862a15c2c",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10637650": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "c9c7cfc4da7654f3bcc6a0e3a4446ec0425d9c0122f42dceab07400f5c98b2be",
+      "jdHash": "04ce250ed4bd961307b6fa9973cf60a5a7c2c05159305c8fcf1adb32d30c7eba",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10637651": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "380824008ff1a98551a1c5148e3a3659a7b06ac0f637e5467cdaff9c9213968c",
+      "jdHash": "9bec9623c5ce9c102e491b9aa5ee6b4fc11908aa6dc287c509ee1fa41e988264",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10637652": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "b9aaec49f8ebb51abf9d562144fb9239cf08827f3b5f433683fbc61151e97a86",
+      "jdHash": "89c6e8b3c3c4bdefcf4cab5f761c53942f9288febbe387f62f99aca978d3e87a",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10632684": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "e29b49bba2a98f96b650649da95b7b16a53e846a262b2c5b2236f9585f46bcf7",
+      "jdHash": "7c615c35867ba9d8e4155a398ea76e6e59df3e9228c1db8124aad946c659e7c8",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10637633": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "1d5a6a5b3b2a47be461ccbd902772cb52933e32662e02c8f92780b6aabf899e2",
+      "jdHash": "f4c44651878b6c3e2335dd2982f8af6f7994bcc0311a5e11a06d295f49fc19a3",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Apple:apple:200702178": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "285aac151e447c057552ddc5298742c6e9fb1e7b37a434b24daf0b4bf3be3cfa",
+      "jdHash": "60f89fd3e66cebf92be49e2eadc5b12b8d8b3b6f886998eb4646f3d96f209bcb",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Apple:apple:200701540": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "5a8ab0f11e7b46c47401c7ac1249b82a603e2ca0ded07f7cc71d3a78f02abc64",
+      "jdHash": "e5fc8d0f8096a5a41a7e773fda0a49f0a6795c65aee56ee8c79b611a5b7a234a",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Apple:apple:200692400": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "91901f38f957e96a9efb6abb177c485ee1f85800af148a7d23b8b0ffc71c37d3",
+      "jdHash": "0237aba872b1f11c10f636de5e8f1e3495bef78a3524e40b30c9b1c4c4807d23",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10628285": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "194743a86fd684bf32f77d54eeb266de8e3754ee64a69efa5b504cf18dae969e",
+      "jdHash": "769d7dfb6ef913657fdb52e2bb2ab3d47f3addd8c5c58642c4c1c410f8470ec2",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10634418": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "5b90cf5bc22d938596de14bb99ead9a4c008546e9196998bd7c76d0ea854f20c",
+      "jdHash": "999e32aadc2f79730a5ad9803eb5fca4395806d998f8d1e693bd4c52d07fd01b",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10636660": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "dbe26338ec0b02a2942381f242b4a48d4c5e1382c18e27789a0cc865546a7101",
+      "jdHash": "4c05e6b2dc650057987cf64d76ade1c579676489e43221476d103bde073d14ab",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10636714": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "5c12227fdcbe51f0f083d4eb1ea11d43b8eb327a8ce932bc9b27e55d7a034e3f",
+      "jdHash": "d45c7d9409f9efcd0a8e96ed0bacc5f63606bb6e9e93be742b291f96573e45de",
+      "verdict": "stretch",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10636965": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "05c2bc20da88046021626ba9f116b89852a6f1a292344fc1e4af21fa677994b4",
+      "jdHash": "42d3cd097d74c0c29b1122dcd467d7fb3a28908a4b425e93b886735e0e91a57f",
+      "verdict": "match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10637091": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "be4fd826f35ca23792cb6c4868d5d3266c32465d2ecb6fd939bb19cfef37d932",
+      "jdHash": "dc4c58adc00b7b5cb03747e243cb84b5bd990c0cf77fda7ed96376b21c6fec14",
+      "verdict": "stretch",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10637186": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "ffea2bf1bf772fee815df86f249cbc5cbe6234546da6a7174f433b9347f27b07",
+      "jdHash": "dd93b5d019fad1a4bac9315618d39dbe676c02521dd6eae6fc5d5256108df5c0",
+      "verdict": "match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10637187": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "e5633dd5442f411350d86b2dd0c2df8acf7fe171741e1ea5e46589f660e461f6",
+      "jdHash": "7d196280a17087353f01e8b896776a1c056b703f6f1621fe01387106a478275d",
+      "verdict": "strong_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10637188": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "9ca31afccd35c9251786c877fd1a466ae979aa3799b4623dccfb7fe071e41c08",
+      "jdHash": "1147b92ae89d8de1417b30a8c02939cf6b3dc536fe051205f95e38dfd5f4f572",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10637221": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "2e8ab3c1a2dee0cb2b6525e9261ddfa57a9f70439622bc75dfef95187a1ab8e0",
+      "jdHash": "68fef575a1f2dae947c3af3a6f003814c40fda0c9e7aa46ee513b46f61262911",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10637245": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "16f3d551fe3f5f08b4013f813596d3e5d00f5a2b3e312f7e66b94c05db543738",
+      "jdHash": "2392f49b357641fa30f979a5a27eaa3597d489eaa3844c4c488417ca55018d77",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10637288": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "83f0b0ef691eb11cd9b76dc840b7e0ae0607c05c671629e8ff2f5724b8506df9",
+      "jdHash": "9fa66fdeb677de10f343ab711db3fd643e36e05cbf6993d1f29856e972d04d24",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10637303": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "d3f38adcaa6e2129cf0acda434eea98194beabab06355eb9fd563c1edc3add1f",
+      "jdHash": "5ab5494130d7cffb08dc3285a923ea19ec04818e9a5f8be881e8ada10fb0ec31",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Rubrik:greenhouse:8486849": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "ab83927d15567909dc4605348f0ff28fcd20b8d2cc81524d101da5cdd212f577",
+      "jdHash": "2411bef6e0b6eb781dbbd438479f8e254c72a0b53e6bece636b62cc2de5b6b0c",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Rubrik:greenhouse:8486852": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "fd9ff24a63e7147ebe3a19b30253b62b50d291054c567fa45c11b2006cdbd04e",
+      "jdHash": "28f108b01b239d4d1352fbee0578a561ce971971a53bb0222e4661ba1119307c",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Google:google:120522526093648582": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "1549d4eb4b1b92c15e97baa2d3e1a8ad4c69b17c61e7b328a71f22682d008861",
+      "jdHash": "afce018586931f47b5661557d6518b7e5c65cd34db07fa782aca2c67b6489937",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Databricks:greenhouse:8874900002": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "2d2cd663577f1ada9940b92a7634fcfc52fdc8d8c20bee38f74ab7dbe499b369",
+      "jdHash": "301514556772a3ef205bbb56157bd7231f05fde116fa6c2a75cac17b051c7001",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10632612": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "cf6871ef50c4b62cfbf27d32cb0a8d051be46fb12e95824b9a9af9c5f3264bd3",
+      "jdHash": "b8e8e56e08de3451f8f2df9fdd60ebbfc66a5fc14d49994461e2fcb439745c3e",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10633295": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "625fcef28fab85042383244e042edb27c8d43c3cb445dadd14b7585fccd98f86",
+      "jdHash": "12a826d23591a3ce9dae4e1887be16b1532f8be692d65ea1d379bb626d876029",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10634076": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "9016b1d4bc920ae7d95b3fbe3115ab08250dedd476160d167860fe4456733127",
+      "jdHash": "526a7a43f28e5fe39181c0e46f67f5f589ed2b728e05270731e0faf0cb386a6b",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10635003": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "d953946db4ce11500efe8e724b08be2b422c6ba77207223198241617f569c972",
+      "jdHash": "1a65dd4643d5ed868d5f2fa63f9090708fc5840bfa1e965e5d7384d97a461fa5",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10635463": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "0db30c02da24b524aa6e0b51c8bb7fc9ace9a2bf843249b3b2be458cffcaf263",
+      "jdHash": "fa259b08b5ee2ec0b4e1831e922350d5d4470fe595a70382a698479d0a11c861",
+      "verdict": "match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10636304": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "33674fdc24b8c8ed8eb23ff5ac4e27e994c3e87170ecb3016ffc22923c53046a",
+      "jdHash": "1873d8bbda24880e19816b336a18e3ba026cccb045c0a175506311a1f5596db7",
+      "verdict": "match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10636316": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "d5957edd7725df8961921650fe39a1287c15624ca647be136717f71a26848289",
+      "jdHash": "a09f0c92e6b2493d716bbb89a73b9335aee32153a1a3daaff9b529720ba2d4f5",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10636320": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "56bdba49dc9a06bfd5f25493e474c3d6bccba486c13f9f5157123084b8794739",
+      "jdHash": "f4eed6c6db9ae65ab381f915ce54ab5abf147ac43289f34ed20736a0b4ad8da4",
+      "verdict": "stretch",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10636330": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "8873a43aca8da711e8eaf863b3ad45d722727f80e200211f486e4bc498c14215",
+      "jdHash": "8708f0a03cf9cb9895789063b3a8c2f79b30328d61329b76417a7d30ce9cdeca",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10636331": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "d311c75691a9744a16b87cdf0679edd3ed9ad09fe80453f7997c6b68a57a5d21",
+      "jdHash": "cc97aca9862617baf1a0a628929c61df52919943550b009cda95c97f5089dd92",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10636332": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "ca2ca9d9c5cd0b0b57afe86722b8b6ca3864a999d43bd147eda911147c366eeb",
+      "jdHash": "d68dd43f654a117ae7cfa8dc5eb2ea6ee9388416a7ac72639f5afb7b22da92b0",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10636334": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "0317bc6bad6904f546a1da9548953d241191c4b73cb62cb8596f71eafbc7bee3",
+      "jdHash": "2e3496a750b1c2aaf4de4a8d7324f6c7f0f3ff3255603d13ad6c84ef781cf045",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10636344": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "69bcea7d96d8f9c348f4b922e5cd28432e79cab7e5296cd8f598668fea10474d",
+      "jdHash": "e99698117c170502491799530e3b08989f1b8918e75d659a4389576306a31d72",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10636356": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "b13dccd3be2cfccbc33669694fff2536bd4b9ef33b5096275f74ae474150fd4b",
+      "jdHash": "4197cc9bc8eea4dbe0f8858f7cb75be8729ed0eb0b224806e50a31046bdf00c7",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10636525": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "21ec6d182b22f436f9099954dbf9706591d60471ac01552ecb3f1a2b02e16a26",
+      "jdHash": "2af0d258fb82eb767bd98e1e5613a1d9f4c49b40730496eaa7195543407be230",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10636597": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "1ce4b61f63ffe6a82aa1334cf7d9d163de82119753a22aeb39520fb6e945fa7c",
+      "jdHash": "de98ec2ae676d96e560e3aa885576689da8024aee9e579d25dca4513c04f9d2d",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10636916": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "1e96d95e814d2685bfeddaea045eba61d9b1dc16287aad13634cf1df4d7516d8",
+      "jdHash": "e7d1f80fbb0861beb2da8300eda1a1d003185b6ce67b80b53e616263843dbc8c",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Apple:apple:200701643": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "946c7b39d6983f62da535dff1b7657fc418ca091a023122eae161ee022ddb640",
+      "jdHash": "0da7f6275249aeee7c4c1f6a9d46e25825796b561d2851c1db18a7e23e67b961",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Apple:apple:200702422": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "76c32e00c22d9e4e803ce74215e8629dcb7343f7c24baf7e7f0240de9794eb69",
+      "jdHash": "c2c7336089d11d896f0d6d978c161ad95f10829e13af48a34963f46c41276f9d",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10629235": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "85cd599e468e81b93e38ade325c32fd20c05c1d9a0c00f43f920e5f99b90b7ee",
+      "jdHash": "44a474561ee4107755c4f9dd18a1eaddf73732e9b37e969c82d2b939834c398b",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10634469": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "d3351992e8d7eac7c4f0dff5eb2b471ca90346bcee95669c706d027643a868d5",
+      "jdHash": "1ae3047f781440bb7bebfeee936535d510582120e367aef88f952b069fc88013",
+      "verdict": "stretch",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10634879": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "8b48e4730303f18bed5f8efacc62986a8856a073a7a4819dcf863e8749c76943",
+      "jdHash": "a2eeae4beb7cfda367ae5dabdc063231d909703982a5a4f441626d50606d4362",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10634968": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "68acdaf0efe7bb008947b606a5174c50102eb37168983c1b74327c837a292950",
+      "jdHash": "018f795bdfc3ffbdd54d1c07985006ce7338c6c04ae08f9f88ca99bf306c28b4",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10634974": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "75c782face71b112e42d76ebd3879609910a706a582a96989ccbaa855a614d76",
+      "jdHash": "dcbdce19fe58bf3d678e52b4b8349ca069ea995a018c8ceb7d5f6ed472b323da",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10634994": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "789cb1cf8e1847bb1d3b63932c5b6b7dde4fe05b9432635164546272fc00c76f",
+      "jdHash": "eddb63c3ab08bad854d7aeaa8dc77111237d90ecc359a60122922094e8f9b4fd",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10635014": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "47eabf7301a87702edc3c4994d5c28b9479519837d3cd7aa74e457c722573e4c",
+      "jdHash": "d03ab281128385854479107077375f4031261ebe7ab1c821a89ed04c68bd2624",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10635015": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "d463549c4ec5e3cacf7adc1836193435d732b3b4000d60c8a6bf0f2690fee707",
+      "jdHash": "8801b14d29eed1302e750356e428899984eca943068ff28ae2bd2d9f6fcd4804",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10635052": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "a7c8de2c542217ba3a464cef3f1c73caded6a64fa872cc8c93590696fa4b2b50",
+      "jdHash": "62a0b9928607f36b21a4cac9fcb39f5d9d571d1d73115b8dbe925c1133adb7d9",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10635061": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "a9031c8b3307321ee74523109c85dacc1683c455b48e8f894c691ec8ada356a3",
+      "jdHash": "9b7ba06816f69d887054f6ca754065d88440942b3807603e205d2134408393b1",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10635076": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "0bf4c0dfed3900bebb5006042d0183885cb08e41495826ff304f7def89247abe",
+      "jdHash": "07df7c7d2fe94e2cc8efaa3db5f77dcc4bbf07eefd774b42bd71c5ba64af5f84",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10635078": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "a64e20f6239576515e173136bdeb348e2bdf080d56dbd2b4b2e5dbbb832bb2fd",
+      "jdHash": "7068136f9d09f166877738775972b62241d161237e2e1fa62a4cc62c8d399894",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10635086": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "174cf1d3a4ef881490973d61369a8b1ee654f668c9efc87070a9e6ce1100d8c5",
+      "jdHash": "bd9d97ff761c7716dd3587bf59169b470e53475de136ea74cecc119edea0599c",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10635089": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "d9e077af01dce508acb9e784bbe70800947870cceb552b1966658c2d28245756",
+      "jdHash": "6e62b87fcafe0b089e9285bb68e39075768c3f74a3581f45b17d3293ee14e8fc",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10635113": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "5a040085a55ea4adcaddca01fdbff941f1f21e76bb99cd836cee45bf8a51ea87",
+      "jdHash": "9e650a2f64bd2a726d25020bb5806602d3cc55c9f408ebf0e565eed3dac5e713",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10635114": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "57b47f0ade1b0574a3d9bc28696e836e8dcf193a0fc84d4b44672e0d385d3b04",
+      "jdHash": "a01b2656e89e361b0454c331ffa2ec80d2aed0c9ac543d07c00dbf7d0b4e00b9",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10635115": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "contentHash": "865d9781b22b4182810336c850b212e3c9b901930f1d910c597070ee8630a826",
+      "jdHash": "a0ba5c377b39d80f5ec97c7a0c6f8a5560a53a51695451e98b0546ab0266f4c9",
+      "verdict": "needs_review",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    }
+  },
+  "reposts": {
+    "amazon|data engineer i data engineer rbs|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|system development engineer kindle ingestion experience|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|data scientist ii aws quick|chennai": "2026-12-29T16:25:41.654Z",
+    "amazon|system devlopment engineer|chennai": "2026-12-29T16:25:41.654Z",
+    "amazon|data engineer i|chennai": "2026-12-29T16:25:41.654Z",
+    "amazon|support engineer iii quest|chennai": "2026-12-29T16:25:41.654Z",
+    "sarvam ai|full stack engineer kivi|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|software development engineer ii featured merchant algorithm|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|sde ii unifiedauth|hyderabad": "2026-12-29T16:25:41.654Z",
+    "amazon|sr data scientist aws quick|chennai": "2026-12-29T16:25:41.654Z",
+    "amazon|business analyst ii gfs ppt|bengaluru": "2026-12-29T16:25:41.654Z",
+    "salesforce|software engineering lmts backend distributed systems|bengaluru": "2026-12-29T16:25:41.654Z",
+    "salesforce|software engineering mts backend|hyderabad": "2026-12-29T16:25:41.654Z",
+    "amazon|data scientist international seller services|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|catalog specialist wwrr science annotation team|hyderabad": "2026-12-29T16:25:41.654Z",
+    "amazon|sr technical program manager whs tech|bengaluru": "2026-12-29T16:25:41.654Z",
+    "sarvam ai|senior ios engineer kivi|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|business intel engineer i finops|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|software development engineer ii|hyderabad": "2026-12-29T16:25:41.654Z",
+    "amazon|ahs sr specialist english german account health support|hyderabad": "2026-12-29T16:25:41.654Z",
+    "amazon|content editor cs4 customer service stores solutions content|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|sde ii platform bsp engineer ssg|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|channel relationship manager|mumbai": "2026-12-29T16:25:41.654Z",
+    "amazon|team lead|pune": "2026-12-29T16:25:41.654Z",
+    "amazon|sr product marketing manager 3p measurement amazon ads|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|senior solutions architect integrations|hyderabad": "2026-12-29T16:25:41.654Z",
+    "amazon|senior product manager technical|bengaluru": "2026-12-29T16:25:41.654Z",
+    "apple|technical analyst ets|bengaluru": "2026-12-29T16:25:41.654Z",
+    "apple|site reliability engineer|bengaluru": "2026-12-29T16:25:41.654Z",
+    "apple|software engineer search indexing platform apple ads|hyderabad": "2026-12-29T16:25:41.654Z",
+    "amazon|software dev engineer ii ads ai core infra|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|gss sourcing recruiter wwas ta c sourcing|mumbai": "2026-12-29T16:25:41.654Z",
+    "amazon|sps associate sps|kolkata": "2026-12-29T16:25:41.654Z",
+    "rubrik|specialist sales engineer identity resilience|bengaluru": "2026-12-29T16:25:41.654Z",
+    "rubrik|specialist sales engineer cloud|bengaluru": "2026-12-29T16:25:41.654Z",
+    "google|network operations engineer google enterprise network operations|bengaluru": "2026-12-29T16:25:41.654Z",
+    "databricks|solutions architect|india": "2026-12-29T16:25:41.654Z",
+    "amazon|software development manager builder foundations grid|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|sr supply chain manager network strategy and performance|hyderabad": "2026-12-29T16:25:41.654Z",
+    "amazon|quality audit representative noc vigil|hyderabad": "2026-12-29T16:25:41.654Z",
+    "amazon|business intelligence engineer ii minerva|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|manager iii program management first mile s op|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|whs officer|gurugram": "2026-12-29T16:25:41.654Z",
+    "amazon|data engineer amazon business flywheel inputs|hyderabad": "2026-12-29T16:25:41.654Z",
+    "amazon|packaging associate s in packaging|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|program manager routing insights and analytics|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|team lead last mile tl brud|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|senior risk manager inspection finance operations risk governance experience finance operations risk governance experience forge|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|software development engineer ii relay fleet technology|gurugram": "2026-12-29T16:25:41.654Z",
+    "apple|database engineer search sre|hyderabad": "2026-12-29T16:25:41.654Z",
+    "apple|ml system software engineer|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|customer excellence specialist amazon air cargo|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|principal risc cost to serve risc|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|manager business intelligence fraud investigations recovery enforcement fire|hyderabad": "2026-12-29T16:25:41.654Z",
+    "amazon|manager real estate goes team|gurugram": "2026-12-29T16:25:41.654Z",
+    "amazon|research science manager finance automation|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|applied scientist ii prime video x ray|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|applied scientist i prime video experiences technology|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|sr software dev engineer|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|reliability maintenance engineer rme|chennai": "2026-12-29T16:25:41.654Z",
+    "amazon|sr category manager 3p now amazon now|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|senior product manager tech amazon now|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|retail vendor manager amazon now|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|team lead quick commerce f f center var|gurugram": "2026-12-29T16:25:41.654Z",
+    "amazon|senior risk manager inspection finance operations risk governance experience finance operations risk governance experience forge|hyderabad": "2026-12-29T16:25:41.654Z",
+    "meesho|manager hr coe|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|support engineer ii cmt tech support|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|investigation associate|hyderabad": "2026-12-29T16:25:41.654Z",
+    "amazon|senior program manager last mile analytics and quality|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|advertising account specialist amazon|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|account manager ad sales amazon ads|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|quality service associate|chennai": "2026-12-29T16:25:41.654Z",
+    "amazon|executive assistant ii seller fulfillment technology|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|software development engineer iii customer experience infrastructure cxi|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|software development manager iii cross border tech|bengaluru": "2026-12-29T16:25:41.654Z",
+    "amazon|data center logistics specialist data center logistics specialist|mumbai": "2026-12-29T16:25:41.654Z",
+    "amazon|brand specialist italian|gurugram": "2026-12-29T16:25:41.654Z"
+  },
+  "health": {
+    "Stripe": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 719
+    },
+    "Databricks": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 690
+    },
+    "Airbnb": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 198
+    },
+    "Rubrik": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 232
+    },
+    "Tower Research Capital": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 87
+    },
+    "Glean": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 112
+    },
+    "WorldQuant": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 79
+    },
+    "Groww": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 8
+    },
+    "Slice": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 5
+    },
+    "Spotify": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 0
+    },
+    "CRED": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 12
+    },
+    "Meesho": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 62
+    },
+    "Zeta": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 31
+    },
+    "Mindtickle": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 16
+    },
+    "Freshworks": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 0
+    },
+    "Notion": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 174
+    },
+    "Sarvam AI": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 47
+    },
+    "Atlan": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 6
+    },
+    "Salesforce": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 40
+    },
+    "Amazon": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 400
+    },
+    "Atlassian": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 0
+    },
+    "Google": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 20
+    },
+    "Microsoft": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "parse_failed",
+      "jobs": 0,
+      "note": "jobs.careers.microsoft.com renders jobs client-side (Eightfold); no server-side job data. Needs a headless browser."
+    },
+    "Meta": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "parse_failed",
+      "jobs": 0,
+      "note": "metacareers.com serves a JS shell and its GraphQL API rejects non-browser clients. Needs a headless browser."
+    },
+    "Uber": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "parse_failed",
+      "jobs": 0,
+      "note": "uber.com/careers is behind a Cloudflare challenge (403). Needs a headless browser or a proxy."
+    },
+    "DE Shaw": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 456
+    },
+    "Apple": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 209
+    },
+    "LinkedIn": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "unsupported",
+      "jobs": 0,
+      "note": "no public jobs API; guest search HTML returned 429 on pagination — needs a headless browser or licensed API"
+    },
+    "Postman": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 51
+    },
+    "Rippling": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 429
+    },
+    "Nutanix": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 115
+    },
+    "Zomato": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "unsupported",
+      "jobs": 0,
+      "note": "Eternal's careers page has no server-side openings feed; the old SmartRecruiters board (Zomato1) only has stale 2016 postings"
+    },
+    "Emergent": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 22
+    },
+    "Wayfair": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 406
+    },
+    "EightfoldAI": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 31
+    },
+    "LG Ad Solutions": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 16
+    },
+    "Graviton": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 16
+    },
+    "NK Securities": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 16
+    },
+    "Alphagrep": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 14
+    },
+    "Kivi Capital": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "unsupported",
+      "jobs": 0,
+      "note": "static join.html lists 2 generic roles linking to PDF JDs (email apply); no ATS or structured feed"
+    },
+    "SquarePoint": {
+      "at": "2026-12-29T16:25:41.654Z",
+      "status": "ok",
+      "jobs": 84
+    }
+  },
+  "runs": [
+    {
+      "runId": "run-20261229162541",
+      "at": "2026-12-29T16:31:43.578Z",
+      "status": "degraded",
+      "postingsSeen": 4803,
+      "newPostings": 4467,
+      "alerted": 63,
+      "llmCalls": 15
+    }
+  ],
+  "lastAlertAt": "2026-12-29T16:25:41.654Z",
+  "lastRunAt": "2026-12-29T16:31:43.578Z"
+}
