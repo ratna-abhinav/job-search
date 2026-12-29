@@ -6,4 +6,5 @@
  */
 import "./google.js";
 import "./deshaw.js";
+import "./alphagrep.js";
 import "./blocked.js";

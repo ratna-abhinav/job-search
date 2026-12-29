@@ -144,8 +144,8 @@ flowchart TD
   G --> G3["ashby"]
   G --> G4["workday"]
   G --> G5["amazon"]
-  G --> G6["icims"]
-  G --> G7["html<br/>google · deshaw · blocked"]
+  G --> G6["icims · jobvite · eightfold · rippling · wayfair · apple"]
+  G --> G7["html<br/>google · deshaw · alphagrep · blocked"]
   G --> G8["unknown → unsupported"]
 
   G1 & G2 & G3 & G4 & G5 & G6 & G7 --> H["RawJob (uniform)"]
@@ -314,19 +314,32 @@ registerExtractor({
 **Return `null`, not `[]`, when the page structure isn't recognized.** That is
 how "0 open roles" stays distinguishable from "I'm blind".
 
-Shipped extractors: `google`, `deshaw`. `microsoft`, `meta`, `uber` are
-registered but report `parse_failed` with a reason — see
+Shipped extractors: `google`, `deshaw`, `alphagrep`. `microsoft`, `meta`,
+`uber` are registered but report `parse_failed` with a reason — see
 [`src/adapters/extractors/blocked.ts`](src/adapters/extractors/blocked.ts);
-all three need a headless browser, which a free GitHub Actions runner can't give.
+all three need a headless browser or a private API that a free GitHub Actions
+runner can't reach.
 
 ### Verified working ATS slugs
 
 **Greenhouse:** stripe, databricks, airbnb, rubrik, towerresearchcapital,
-gleanwork, worldquant, groww, slice ·
+gleanwork, worldquant, groww, slice, squarepointcapital, gravitonresearchcapital,
+emergentlabsinc, nksecuritiesresearch ·
 **Lever:** spotify, cred, meesho, zeta, mindtickle, freshworks ·
-**Ashby:** notion, sarvam, atlan ·
-**Workday:** `salesforce` / `External_Career_Site` / `wd12` ·
-**Amazon:** `country=IND` · **iCIMS:** Atlassian `/endpoint/careers/listings`
+**Ashby:** notion, sarvam, atlan, lgads ·
+**Workday:** `salesforce` / `External_Career_Site` / `wd12`, `postman` / `careers` / `wd108` ·
+**Amazon:** `country=IND` · **iCIMS:** Atlassian `/endpoint/careers/listings` ·
+**Jobvite:** `nutanix` (the Cloudflare-walled careers.nutanix.com mirrors the same postings) ·
+**Eightfold:** `eightfold.ai` ·
+**Rippling:** Algolia jobs index for the list + `api.rippling.com` board API for full JDs ·
+**Wayfair:** `careers/job_search_data` JSON (full JD inline, Avature apply links) ·
+**Apple:** search-page hydration JSON, scoped to India (`location=postLocation-INDC`) ·
+**HTML extractors:** Google, DE Shaw, AlphaGrep
+
+**Known limits:** LinkedIn has no public jobs API (guest search HTML 429s on
+pagination), Zomato/Eternal's careers page serves no openings feed, and Kivi
+Capital's `join.html` only links PDF JDs — these three remain `unknown` with a
+note. Meta, Microsoft and Uber still need a headless browser.
 
 `npm run smoke` crawls every board and prints a live health table. `npm run
 smoke -- --only salesforce`. `npm run smoke -- --india`.
@@ -356,7 +369,7 @@ CI uses repository secrets.
 ## 8. Tests
 
 ```bash
-npm test          # 142 tests
+npm test          # 160 tests
 npm run typecheck
 npm run build
 ```
@@ -374,8 +387,9 @@ About Me.md                 source of truth for your profile
 config/companies.json       41 target companies + ATS slugs
 config/profile.overrides.json  optional profile patch (see profile/index.ts)
 src/
-  adapters/                 greenhouse · lever · ashby · workday · amazon · icims · html
-    extractors/             google · deshaw · blocked
+  adapters/                 greenhouse · lever · ashby · workday · amazon · icims ·
+                            jobvite · eightfold · rippling · wayfair · apple · html
+    extractors/             google · deshaw · alphagrep · blocked
   agents/                   triage · evaluate · deepdive
   llm/                      schema · client · schemas · prompts
   profile/                  compile · index · build

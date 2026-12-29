@@ -72,6 +72,31 @@ export function extractJsonAfter(html: string, marker: string): unknown {
   return undefined;
 }
 
+/**
+ * Inner HTML of the first `<div class="... className ...">`, balancing nested
+ * `<div>` tags. Used by detail-page extractors whose JD lives in one container
+ * (Jobvite, AlphaGrep). Returns undefined when the container is absent.
+ */
+export function extractDivByClass(html: string, className: string): string | undefined {
+  const escaped = className.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const open = new RegExp(`<div\\b[^>]*\\bclass=["'][^"']*\\b${escaped}\\b[^"']*["'][^>]*>`, "i").exec(html);
+  if (!open) return undefined;
+  const start = open.index + open[0].length;
+  const tags = /<div\b|<\/div\s*>/gi;
+  tags.lastIndex = start;
+  let depth = 1;
+  let tag: RegExpExecArray | null;
+  while ((tag = tags.exec(html))) {
+    if (tag[0].toLowerCase().startsWith("</")) {
+      depth--;
+      if (depth === 0) return html.slice(start, tag.index);
+    } else {
+      depth++;
+    }
+  }
+  return undefined;
+}
+
 const StoredJobSchema = z
   .object({
     title: z.string().min(1),

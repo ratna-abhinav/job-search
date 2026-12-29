@@ -8,7 +8,21 @@ export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
 const CompanySchema = z.object({
   company: z.string().min(1),
-  ats: z.enum(["greenhouse", "lever", "ashby", "workday", "amazon", "icims", "html", "unknown"]),
+  ats: z.enum([
+    "greenhouse",
+    "lever",
+    "ashby",
+    "workday",
+    "amazon",
+    "icims",
+    "jobvite",
+    "eightfold",
+    "rippling",
+    "wayfair",
+    "apple",
+    "html",
+    "unknown",
+  ]),
   slug: z.string().optional(),
   tenant: z.string().optional(),
   site: z.string().optional(),
@@ -33,7 +47,10 @@ export function loadCompanies(path = resolve(ROOT, "config/companies.json")): Co
   for (const c of parsed.companies) {
     if (seen.has(c.company)) throw new Error(`Duplicate company in companies.json: ${c.company}`);
     seen.add(c.company);
-    if ((c.ats === "greenhouse" || c.ats === "lever" || c.ats === "ashby") && !c.slug) {
+    if (
+      (c.ats === "greenhouse" || c.ats === "lever" || c.ats === "ashby" || c.ats === "jobvite" || c.ats === "eightfold") &&
+      !c.slug
+    ) {
       throw new Error(`${c.company}: ats=${c.ats} requires a slug`);
     }
     if (c.ats === "workday" && (!c.tenant || !c.site)) {

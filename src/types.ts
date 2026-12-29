@@ -7,6 +7,11 @@ export type AtsKind =
   | "workday"
   | "amazon"
   | "icims"
+  | "jobvite"
+  | "eightfold"
+  | "rippling"
+  | "wayfair"
+  | "apple"
   | "html"
   | "unknown";
 

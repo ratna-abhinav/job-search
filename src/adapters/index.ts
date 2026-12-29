@@ -2,13 +2,18 @@ import type { CompanyConfig } from "../config.js";
 import type { Http } from "../http.js";
 import type { BoardResult } from "../types.js";
 import { amazonAdapter } from "./amazon.js";
+import { appleAdapter } from "./apple.js";
 import { ashbyAdapter } from "./ashby.js";
+import { eightfoldAdapter } from "./eightfold.js";
 import { greenhouseAdapter } from "./greenhouse.js";
 import { htmlAdapter } from "./html.js";
 import { icimsAdapter } from "./icims.js";
 import "./extractors/index.js";
+import { jobviteAdapter } from "./jobvite.js";
 import { leverAdapter } from "./lever.js";
+import { ripplingAdapter } from "./rippling.js";
 import { boardFail, type Adapter } from "./util.js";
+import { wayfairAdapter } from "./wayfair.js";
 import { workdayAdapter } from "./workday.js";
 
 const ADAPTERS: Record<string, Adapter> = {
@@ -18,6 +23,11 @@ const ADAPTERS: Record<string, Adapter> = {
   workday: workdayAdapter,
   amazon: amazonAdapter,
   icims: icimsAdapter,
+  jobvite: jobviteAdapter,
+  eightfold: eightfoldAdapter,
+  rippling: ripplingAdapter,
+  wayfair: wayfairAdapter,
+  apple: appleAdapter,
   html: htmlAdapter,
 };
 

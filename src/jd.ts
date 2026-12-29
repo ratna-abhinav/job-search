@@ -2,6 +2,11 @@ import type { Http } from "./http.js";
 import type { Job } from "./types.js";
 import { hashJd, stripHtml, truncate } from "./text.js";
 import { fetchWorkdayDetail } from "./adapters/workday.js";
+import { extractAppleJd } from "./adapters/apple.js";
+import { eightfoldDetailText } from "./adapters/eightfold.js";
+import { extractJobviteJd } from "./adapters/jobvite.js";
+import { ripplingDetailText } from "./adapters/rippling.js";
+import { extractAlphagrepJd } from "./adapters/extractors/alphagrep.js";
 
 export interface JdResult {
   jdText: string;
@@ -48,8 +53,9 @@ export async function fetchJd(http: Http, job: Job): Promise<JdResult> {
     } else {
       const res = await http.request(job.detail.url);
       if (res.ok) {
-        const text = extractReadable(stripHtml(res.text));
-        if (text.length >= 400) {
+        const picked = htmlDetailText(res.text, job.detail.url);
+        const text = picked ?? extractReadable(stripHtml(res.text));
+        if (text.length >= (picked ? 200 : 400)) {
           return { jdText: text, jdHash: hashJd(text), source: "html" };
         }
       }
@@ -82,11 +88,35 @@ async function fetchApiDetail(http: Http, job: Job): Promise<string | undefined>
   });
   if (!res.ok || !data) return undefined;
 
+  // Eightfold PCSX: { data: { jobDescription } }
+  if (detail.url.includes("/api/pcsx/position_details")) {
+    const jd = eightfoldDetailText(data);
+    if (jd) return stripHtml(jd);
+  }
+
+  // Rippling board API: { description: { role, company } }
+  if (detail.url.includes("/platform/api/ats/v1/board/")) {
+    const jd = ripplingDetailText(data);
+    if (jd) return stripHtml(jd);
+  }
+
   // Greenhouse: { content }
   if (typeof data.content === "string") return stripHtml(data.content);
 
   // Generic: walk for the longest HTML-ish string field.
   return longestStringField(data);
+}
+
+/**
+ * Some boards hide the JD inside structured page payloads (hydration JSON,
+ * a single container element) instead of readable markup. Pick it out first;
+ * if the page is not one of those, fall back to the generic readable text.
+ */
+function htmlDetailText(html: string, url: string): string | undefined {
+  if (/jobs\.apple\.com\//i.test(url)) return extractAppleJd(html);
+  if (/jobs\.jobvite\.com\//i.test(url)) return extractJobviteJd(html);
+  if (/alpha-grep\.com\//i.test(url)) return extractAlphagrepJd(html);
+  return undefined;
 }
 
 function longestStringField(obj: unknown, depth = 0): string | undefined {

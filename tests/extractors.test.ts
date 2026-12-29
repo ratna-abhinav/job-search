@@ -138,6 +138,47 @@ describe("deshaw extractor", () => {
   });
 });
 
+const alphagrep: CompanyConfig = {
+  company: "Alphagrep",
+  ats: "html",
+  extractor: "alphagrep",
+  tier: "best_effort",
+  baseUrl: "https://alpha-grep.com/career/",
+};
+
+/** Shape copied from the live AlphaGrep careers page, trimmed to two postings. */
+function alphagrepPage(): string {
+  return `<html><body><div class="jobReults" id="jobReults"><ul class="result-list">
+    <li><a href='/career-opportunity/?jid=8720225002'><div><p class="eut-job-title">2027 Campus Program</p></div><span class='jobLocation'>Shanghai<strong class='symLoc'> <i class='fa fa-chevron-circle-right' aria-hidden='true'></i></strong></span></a></li>
+    <li><a href='/career-opportunity/?jid=6902979002'><div><p class="eut-job-title">Devops Engineer</p></div><span class='jobLocation'>Bangalore<strong class='symLoc'> <i class='fa fa-chevron-circle-right' aria-hidden='true'></i></strong></span></a></li>
+  </ul></div></body></html>`;
+}
+
+describe("alphagrep extractor", () => {
+  const extractor = getExtractor("alphagrep");
+  it("is registered", () => expect(extractor).toBeDefined());
+
+  it("maps the WordPress careers list into absolute job links", () => {
+    const jobs = extractor!.parse(alphagrepPage(), alphagrep)!;
+    expect(jobs).toHaveLength(2);
+    expect(jobs[0]!.key).toBe("Alphagrep:html:8720225002");
+    expect(jobs[0]!.title).toBe("2027 Campus Program");
+    expect(jobs[0]!.location).toBe("Shanghai");
+    expect(jobs[0]!.url).toBe("https://alpha-grep.com/career-opportunity/?jid=8720225002");
+    expect(jobs[1]!.title).toBe("Devops Engineer");
+    expect(jobs[1]!.location).toBe("Bangalore");
+    expect(jobs[1]!.detail).toEqual({ kind: "html", url: "https://alpha-grep.com/career-opportunity/?jid=6902979002" });
+  });
+
+  it("returns null when the page is not the careers listing", () => {
+    expect(extractor!.parse("<html><body>maintenance</body></html>", alphagrep)).toBeNull();
+  });
+
+  it("returns an empty list when the listing renders no items", () => {
+    expect(extractor!.parse(`<div class="jobReults" id="jobReults"></div>`, alphagrep)).toEqual([]);
+  });
+});
+
 describe("blocked extractors", () => {
   it("report a reason instead of looking empty", () => {
     for (const name of ["microsoft", "meta", "uber"]) {
