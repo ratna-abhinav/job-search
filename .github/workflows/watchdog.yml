@@ -1,0 +1,42 @@
+name: Job Radar Watchdog
+
+# GitHub's scheduled runs are best-effort and can be silently dropped during
+# high load. This watchdog fires ~50 minutes after each scheduled radar slot;
+# if the Job Radar workflow has not succeeded within the last 90 minutes, it
+# re-dispatches the run (a real run, not a dry run).
+
+on:
+  schedule:
+    - cron: "25 4 * * *"   # 09:55 IST — covers the 09:07 IST radar slot
+    - cron: "25 13 * * *"  # 18:55 IST — covers the 18:07 IST radar slot
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+concurrency:
+  group: job-radar-watchdog
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Re-dispatch Job Radar if its scheduled run was dropped
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          last=$(gh api "repos/$REPO/actions/runs?per_page=30" \
+            --jq '[.workflow_runs[] | select(.name == "Job Radar" and .conclusion == "success")][0].created_at')
+          if [ -z "$last" ]; then
+            echo "no successful Job Radar run found -> dispatching"
+            gh workflow run job-radar.yml
+          elif [ "$(date -d "$last" +%s)" -lt "$(date -d '90 minutes ago' +%s)" ]; then
+            echo "last successful run was $last (>90 min ago) -> dispatching"
+            gh workflow run job-radar.yml
+          else
+            echo "last successful run was $last (<90 min ago) -> nothing to do"
+          fi

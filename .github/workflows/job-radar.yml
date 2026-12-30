@@ -1,12 +1,15 @@
 name: Job Radar
 
-# Two runs a day, 09:00 and 18:00 IST.
-#   30 3 * * *   -> 09:00 IST
-#   30 12 * * *  -> 18:00 IST
+# Two runs a day, ~09:07 and ~18:07 IST.
+#   37 3 * * *   -> 09:07 IST
+#   37 12 * * *  -> 18:07 IST
+# GitHub's cron is best-effort: scheduled runs can be delayed or silently
+# dropped during high load (worst near :00/:30, the most common slots). The odd
+# minute reduces collision, and watchdog.yml re-dispatches a missed run.
 on:
   schedule:
-    - cron: "30 3 * * *"
-    - cron: "30 12 * * *"
+    - cron: "37 3 * * *"
+    - cron: "37 12 * * *"
   workflow_dispatch:
     inputs:
       dry_run:

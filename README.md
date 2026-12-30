@@ -2,7 +2,7 @@
 
 An **agentic job radar**: crawls 41 target companies' career pages, reads **every
 job description** with an LLM, decides what actually fits *you*, and emails you
-twice a day at **09:00 and 18:00 IST** (`30 3 * * *`, `30 12 * * *` UTC).
+twice a day at **09:07 and 18:07 IST** (`37 3 * * *`, `37 12 * * *` UTC).
 
 The single source of truth for your fit is [`About Me.md`](About Me.md).
 
@@ -48,13 +48,21 @@ commits its own state. **No credit card.**
 ```yaml
 on:
   schedule:
-    - cron: "30 3 * * *"   # 09:00 IST
-    - cron: "30 12 * * *"  # 18:00 IST
+    - cron: "37 3 * * *"   # 09:07 IST
+    - cron: "37 12 * * *"  # 18:07 IST
 ```
 
-GitHub cron is **UTC** and minimum granularity is 1 minute. GitHub can queue
-scheduled runs by up to 15 minutes on busy hours. `concurrency: job-radar`
-prevents overlapping runs, which would otherwise race on `data/state.json`.
+GitHub cron is **UTC** and minimum granularity is 1 minute. Scheduled runs are
+**best-effort**: GitHub can delay them by many minutes or **silently drop
+them** during high load (worst near `:00`/`:30`, the most popular slots — the
+odd minute is deliberate). Two mitigations:
+
+- `concurrency: job-radar` prevents overlapping runs, which would otherwise
+  race on `data/state.json`.
+- **`watchdog.yml`** fires ~50 minutes after each slot, checks the last
+  successful run via the API, and re-dispatches Job Radar if the scheduled run
+  was dropped. A redundant dispatch is harmless: fresh state suppresses
+  everything, so it costs no LLM calls and sends no email.
 
 ### Why not Cloudflare Workers / Vercel Hobby / Render?
 
