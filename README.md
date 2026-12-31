@@ -59,10 +59,15 @@ odd minute is deliberate). Two mitigations:
 
 - `concurrency: job-radar` prevents overlapping runs, which would otherwise
   race on `data/state.json`.
-- **`watchdog.yml`** fires ~50 minutes after each slot, checks the last
-  successful run via the API, and re-dispatches Job Radar if the scheduled run
-  was dropped. A redundant dispatch is harmless: fresh state suppresses
-  everything, so it costs no LLM calls and sends no email.
+- **`watchdog.yml`** fires ~50 minutes after each slot and re-dispatches Job
+  Radar only if no run is queued/in progress and no run succeeded in the last
+  90 minutes — so a merely *delayed* run (GitHub can also queue jobs for hours
+  when runners are scarce) is left alone, while a *dropped* one is recovered.
+  A redundant dispatch is harmless anyway: fresh state suppresses everything,
+  so it costs no LLM calls and sends no email.
+- GitHub's scheduler and runner queue can both lag by hours on busy days. If
+  punctual delivery matters, the robust complement is an external scheduler
+  (e.g. cron-job.org) calling the `workflow_dispatch` API at the right time.
 
 ### Why not Cloudflare Workers / Vercel Hobby / Render?
 

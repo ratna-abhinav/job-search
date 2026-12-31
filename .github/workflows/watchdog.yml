@@ -1,14 +1,17 @@
 name: Job Radar Watchdog
 
-# GitHub's scheduled runs are best-effort and can be silently dropped during
-# high load. This watchdog fires ~50 minutes after each scheduled radar slot;
-# if the Job Radar workflow has not succeeded within the last 90 minutes, it
-# re-dispatches the run (a real run, not a dry run).
+# Two failure modes of GitHub's best-effort cron:
+#   1. a scheduled run is never dispatched (dropped) -> re-dispatch it here
+#   2. it is dispatched but sits queued for a runner for hours -> it is NOT
+#      missing, so the watchdog must not dispatch a duplicate
+# This fires ~50 minutes after each radar slot and only dispatches when there
+# is no Job Radar run queued/in progress AND no successful run in the last
+# 90 minutes.
 
 on:
   schedule:
-    - cron: "25 4 * * *"   # 09:55 IST — covers the 09:07 IST radar slot
-    - cron: "25 13 * * *"  # 18:55 IST — covers the 18:07 IST radar slot
+    - cron: "25 4 * * *"   # 09:55 IST - covers the 09:07 IST radar slot
+    - cron: "25 13 * * *"  # 18:55 IST - covers the 18:07 IST radar slot
   workflow_dispatch:
 
 permissions:
@@ -28,15 +31,22 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
-          last=$(gh api "repos/$REPO/actions/runs?per_page=30" \
-            --jq '[.workflow_runs[] | select(.name == "Job Radar" and .conclusion == "success")][0].created_at')
-          if [ -z "$last" ]; then
-            echo "no successful Job Radar run found -> dispatching"
-            gh workflow run job-radar.yml
-          elif [ "$(date -d "$last" +%s)" -lt "$(date -d '90 minutes ago' +%s)" ]; then
-            echo "last successful run was $last (>90 min ago) -> dispatching"
-            gh workflow run job-radar.yml
-          else
-            echo "last successful run was $last (<90 min ago) -> nothing to do"
+          active=$(gh api "repos/$REPO/actions/runs?per_page=30" \
+            --jq '[.workflow_runs[] | select(.name == "Job Radar" and (.status == "queued" or .status == "in_progress" or .status == "waiting" or .status == "requested" or .status == "pending"))] | length')
+          if [ "$active" != "0" ]; then
+            echo "a Job Radar run is already queued/in progress ($active) -> nothing to do"
+            exit 0
           fi
+
+          last=$(gh api "repos/$REPO/actions/runs?per_page=30" \
+            --jq '[.workflow_runs[] | select(.name == "Job Radar" and .conclusion == "success")][0].created_at // empty')
+          if [ -n "$last" ] && [ "$(date -d "$last" +%s)" -ge "$(date -d '90 minutes ago' +%s)" ]; then
+            echo "last successful run was $last (<90 min ago) -> nothing to do"
+            exit 0
+          fi
+
+          echo "last successful run: ${last:-never} (>90 min ago) -> dispatching"
+          # --ref is required: this job has no checkout, so gh cannot infer a branch.
+          gh workflow run job-radar.yml --ref "$DEFAULT_BRANCH"
