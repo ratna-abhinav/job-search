@@ -137,6 +137,31 @@
       "at": "2026-12-30T23:33:11.042Z",
       "verdict": "stretch",
       "score": 45
+    },
+    "Amazon:amazon:10635347": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "verdict": "match",
+      "score": 70
+    },
+    "Amazon:amazon:10630984": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "verdict": "stretch",
+      "score": 60
+    },
+    "Amazon:amazon:10634067": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "verdict": "stretch",
+      "score": 58
+    },
+    "Amazon:amazon:10636034": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "verdict": "stretch",
+      "score": 55
+    },
+    "Amazon:amazon:10630985": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "verdict": "stretch",
+      "score": 55
     }
   },
   "evaluated": {
@@ -619,6 +644,158 @@
       "verdict": "stretch",
       "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
       "promptVersion": "eval-v1"
+    },
+    "Databricks:greenhouse:9004186002": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "contentHash": "357bb792e2861b66f7b5b999a00a5275331ff81702b84ad965679ddd786d348f",
+      "jdHash": "0d05579d40784a8a2bea71651ea6aed306a6e52928921cca1cb8351711564377",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10639902": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "contentHash": "e226f77b9c84a0da122dfeddc10454b478737f961e2ef493862cc037d08182b9",
+      "jdHash": "9c4df266e2691ebe0e068c18c56a5335965e2173deb9f13f8a53e548697ef81f",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Salesforce:workday:/job/India---Bangalore/Software-Engineering-LMTS_JR338174": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "contentHash": "4591a512f511a44738ed3585c6bd2ccce474e9633b383e9404bb4d280b83a921",
+      "jdHash": "8a7f31ebc45c9fa00c8ce486ef2e9a37dc779a843bacf782d90ccc4679505203",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10638317": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "contentHash": "f7409bd6ea8dda8b788dd72b2b95bf978069d426d31a63751744d14d7f6e22ef",
+      "jdHash": "71c9895b115c10b61dcc1e3e1c1224613a96ee92833b675b1ce362250c34d84d",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10638936": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "contentHash": "423b4f144256bf5f66cbc6270ac242e37d7ff21d6b8d12fa2eb790b3d51f1892",
+      "jdHash": "95e72c7880f2b839e29ce64a79e5e1a85cdde8da89366726f35b00aa837598ed",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10638938": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "contentHash": "68c00c8f52935caccf3ba03c78cb4e745caaa40fef69074cbfd8fe832b734ac8",
+      "jdHash": "dc1ed5da88129cb3919e64e140cc7265015e6d5b8bc5fbc2a98e9421bc17a51d",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Sarvam AI:ashby:9b015b98-4dc8-4e28-9ea8-15152157a87e": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "contentHash": "4788981aa488b1613b59eb601adb3fe4490020a89a62e5c3cad330b3a2e71efd",
+      "jdHash": "3695259f951518811c5c6aedc379fcfb83499ee29eab5c5eabaebce8a637ba62",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10637176": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "contentHash": "ce69896814dd34956f06f2b052abe57b707c55596e627c8cdc2fb2f8b11fff8d",
+      "jdHash": "b48a9d78f7d1175fd05cd74267aa3c0586becbfe60a88899468510e9a6747cbe",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10635114": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "contentHash": "57b47f0ade1b0574a3d9bc28696e836e8dcf193a0fc84d4b44672e0d385d3b04",
+      "jdHash": "a01b2656e89e361b0454c331ffa2ec80d2aed0c9ac543d07c00dbf7d0b4e00b9",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10635347": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "contentHash": "90b0abee2935e4cb306149ea31f8375e090a574052b9186d83a8a8a74f375222",
+      "jdHash": "04ae0a463a33cd9e9a0b1426e5145984aa2ad66bbec62ca5899d891f4d3a3192",
+      "verdict": "match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10636030": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "contentHash": "aba5da4b11b8799ab2a8a02215dc2ef07cab3c691d698f8b0de23ce9a0fd8e98",
+      "jdHash": "203e9fd1305a57e5ed6439fc105c7c133792c103ecea8ce79d87bbe013e1a8cc",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10636031": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "contentHash": "1b7106da9799ad621ae4260da062d70b3165a597ccf1b767639b1c3abd58b7a0",
+      "jdHash": "f1a71488ed731d5f9d6ef3cb339bb04e40fb1e581124535d97fd8dcef3f4ac50",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10636034": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "contentHash": "0702e918fa18279c56546c9184124552ed602642a29258caa15c4c5fe83d253a",
+      "jdHash": "4b49a998dc9a01f5e4b08cec7467e2ac8f87bdd11dd159da9810ccf9c7ffc3f5",
+      "verdict": "stretch",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Apple:apple:200690088": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "contentHash": "6434fc4689845b9cd7e904ef8e36222fa2dddf270e1d43f6de1c90f91fcd66ed",
+      "jdHash": "829870ee6b1bd6af1279d64357586d78b1c7a9b022fd6eb534b8445dfefc212c",
+      "verdict": "stretch",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10630984": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "contentHash": "694bf76c15aa33082c97ef7c70692dab3164e94174c6610a885bc2b1e93a5ea2",
+      "jdHash": "91f1076626b948de157b7457f28c92d8368569bb443bc8585380bb496278d73a",
+      "verdict": "stretch",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10630985": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "contentHash": "ca224583987f5de5b008fc12c190275a913655da279d2517c1247e75abaa1440",
+      "jdHash": "735afe91beee72027fbfc1d7da49de87d38d38cb93a5e009e5d899c4b541be3e",
+      "verdict": "stretch",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10634022": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "contentHash": "8ccd34a9fb61161f6fe4fbfe47b575c097760520f1a9bfd0c6eca134b4f41adf",
+      "jdHash": "0c329747fc931c5960d8b2f886767f5b464c33c44224f2fcfce85dad6a223299",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10634042": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "contentHash": "3393c5b454d857bf973033b071641dfd101b505b07b902d48cffca692b52f6a5",
+      "jdHash": "f82068be865eb4062f40d969fbed97f2d8ddf1aed3045a173679486e77f38169",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10634067": {
+      "at": "2026-12-31T11:31:41.641Z",
+      "contentHash": "d0bfb53ba0f479c95850c5fc9ed275aa038ce62c4704ff599a5f511f76c1edaf",
+      "jdHash": "5f8a898b3f9b99781a7c696e2a9548b307cf66967b396d98f5a22abaecff06e4",
+      "verdict": "stretch",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
     }
   },
   "reposts": {
@@ -656,217 +833,236 @@
     "apple|database engineer search sre|hyderabad": "2026-12-30T23:33:11.042Z",
     "amazon|manager business intelligence fraud investigations recovery enforcement fire|hyderabad": "2026-12-30T23:33:11.042Z",
     "amazon|research science manager finance automation|bengaluru": "2026-12-30T23:33:11.042Z",
-    "amazon|sr software dev engineer|bengaluru": "2026-12-30T23:33:11.042Z"
+    "amazon|sr software dev engineer|bengaluru": "2026-12-30T23:33:11.042Z",
+    "amazon|support engineer amazon pharmacy operations|bengaluru": "2026-12-31T11:31:41.641Z",
+    "amazon|software development engineer ii groceryx|bengaluru": "2026-12-31T11:31:41.641Z",
+    "amazon|sde ii ee experiences progressive discovery and monetization|bengaluru": "2026-12-31T11:31:41.641Z",
+    "amazon|business intelligence engineer risk and compliance solutions rcs|bengaluru": "2026-12-31T11:31:41.641Z",
+    "amazon|software development engineer ii wwgst|bengaluru": "2026-12-31T11:31:41.641Z",
+    "databricks|manager fde forward deployed engineering|remote - india": "2026-12-31T11:31:41.641Z",
+    "amazon|program manager ii bar|hyderabad": "2026-12-31T11:31:41.641Z",
+    "salesforce|software engineering lmts backend distributed systems|bengaluru": "2026-12-31T11:31:41.641Z",
+    "amazon|catalog specialist wwrr science annotation team|hyderabad": "2026-12-31T11:31:41.641Z",
+    "amazon|risk specialist fp fraud prevention|bengaluru": "2026-12-31T11:31:41.641Z",
+    "amazon|vrmo seller onboard asc es in person verification var|bengaluru": "2026-12-31T11:31:41.641Z",
+    "sarvam ai|customer experience intern|bengaluru": "2026-12-31T11:31:41.641Z",
+    "amazon|associate quality services|chennai": "2026-12-31T11:31:41.641Z",
+    "amazon|senior product manager tech amazon now|bengaluru": "2026-12-31T11:31:41.641Z",
+    "amazon|vod lc specialist amazon flex voice of driver listening channels|hyderabad": "2026-12-31T11:31:41.641Z",
+    "amazon|software development manager utr operator experience|bengaluru": "2026-12-31T11:31:41.641Z",
+    "amazon|system development engineer amazon global logistics|hyderabad": "2026-12-31T11:31:41.641Z",
+    "amazon|sdet embedded ssg|bengaluru": "2026-12-31T11:31:41.641Z",
+    "apple|software development engineer test|hyderabad": "2026-12-31T11:31:41.641Z"
   },
   "health": {
     "Stripe": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
-      "jobs": 718
+      "jobs": 717
     },
     "Databricks": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
-      "jobs": 683
+      "jobs": 684
     },
     "Airbnb": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 197
     },
     "Rubrik": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
-      "jobs": 234
+      "jobs": 235
     },
     "Tower Research Capital": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 87
     },
     "Glean": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 112
     },
     "WorldQuant": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 79
     },
     "Groww": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 9
     },
     "Slice": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 5
     },
     "Spotify": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 0
     },
     "CRED": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 12
     },
     "Meesho": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 61
     },
     "Zeta": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 31
     },
     "Mindtickle": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 16
     },
     "Freshworks": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 0
     },
     "Notion": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 174
     },
     "Sarvam AI": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 48
     },
     "Atlan": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 6
     },
     "Salesforce": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 40
     },
     "Amazon": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 400
     },
     "Atlassian": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 0
     },
     "Google": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 20
     },
     "Microsoft": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "parse_failed",
       "jobs": 0,
       "note": "jobs.careers.microsoft.com renders jobs client-side (Eightfold); no server-side job data. Needs a headless browser."
     },
     "Meta": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "parse_failed",
       "jobs": 0,
       "note": "metacareers.com serves a JS shell and its GraphQL API rejects non-browser clients. Needs a headless browser."
     },
     "Uber": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "parse_failed",
       "jobs": 0,
       "note": "uber.com/careers is behind a Cloudflare challenge (403). Needs a headless browser or a proxy."
     },
     "DE Shaw": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 456
     },
     "Apple": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 209
     },
     "LinkedIn": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "unsupported",
       "jobs": 0,
       "note": "no public jobs API; guest search HTML returned 429 on pagination — needs a headless browser or licensed API"
     },
     "Postman": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 49
     },
     "Rippling": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
-      "jobs": 424
+      "jobs": 423
     },
     "Nutanix": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 117
     },
     "Zomato": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "unsupported",
       "jobs": 0,
       "note": "Eternal's careers page has no server-side openings feed; the old SmartRecruiters board (Zomato1) only has stale 2016 postings"
     },
     "Emergent": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 22
     },
     "Wayfair": {
-      "at": "2026-12-30T23:33:11.042Z",
-      "status": "http_error",
-      "jobs": 0
+      "at": "2026-12-31T11:31:41.641Z",
+      "status": "ok",
+      "jobs": 406
     },
     "EightfoldAI": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
-      "jobs": 31
+      "jobs": 32
     },
     "LG Ad Solutions": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
-      "jobs": 16
+      "jobs": 15
     },
     "Graviton": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 16
     },
     "NK Securities": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 16
     },
     "Alphagrep": {
-      "at": "2026-12-30T23:33:11.042Z",
-      "status": "network_error",
-      "jobs": 0
+      "at": "2026-12-31T11:31:41.641Z",
+      "status": "ok",
+      "jobs": 14
     },
     "Kivi Capital": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "unsupported",
       "jobs": 0,
       "note": "static join.html lists 2 generic roles linking to PDF JDs (email apply); no ATS or structured feed"
     },
     "SquarePoint": {
-      "at": "2026-12-30T23:33:11.042Z",
+      "at": "2026-12-31T11:31:41.641Z",
       "status": "ok",
       "jobs": 84
     }
@@ -889,8 +1085,17 @@
       "newPostings": 4028,
       "alerted": 16,
       "llmCalls": 27
+    },
+    {
+      "runId": "run-20261231113141",
+      "at": "2026-12-31T11:33:57.186Z",
+      "status": "degraded",
+      "postingsSeen": 4792,
+      "newPostings": 4404,
+      "alerted": 5,
+      "llmCalls": 21
     }
   ],
-  "lastAlertAt": "2026-12-30T23:33:11.042Z",
-  "lastRunAt": "2026-12-30T23:36:39.822Z"
+  "lastAlertAt": "2026-12-31T11:31:41.641Z",
+  "lastRunAt": "2026-12-31T11:33:57.186Z"
 }
