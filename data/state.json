@@ -162,6 +162,26 @@
       "at": "2026-12-31T11:31:41.641Z",
       "verdict": "stretch",
       "score": 55
+    },
+    "Amazon:amazon:10634232": {
+      "at": "2026-12-31T20:10:23.306Z",
+      "verdict": "match",
+      "score": 75
+    },
+    "Amazon:amazon:10634074": {
+      "at": "2026-12-31T20:10:23.306Z",
+      "verdict": "stretch",
+      "score": 58
+    },
+    "Amazon:amazon:10634728": {
+      "at": "2026-12-31T20:10:23.306Z",
+      "verdict": "stretch",
+      "score": 55
+    },
+    "Amazon:amazon:10632506": {
+      "at": "2026-12-31T20:10:23.306Z",
+      "verdict": "stretch",
+      "score": 50
     }
   },
   "evaluated": {
@@ -796,6 +816,86 @@
       "verdict": "stretch",
       "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
       "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10636719": {
+      "at": "2026-12-31T20:10:23.306Z",
+      "contentHash": "8d6a871212790034cd05d4555de5f70589a731b7ed44f06a60531f78f298de46",
+      "jdHash": "e740949b7a0ee5264a6183e9742d0c399c010aba8dc9694089fe6fa27f2ea2a3",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10639945": {
+      "at": "2026-12-31T20:10:23.306Z",
+      "contentHash": "6a21ad199259d5920094b464f1e4df814d9ad1b68a8691617e0830acb0d757ac",
+      "jdHash": "659cb0d498199b33ef7324921c69f39518fefca9f2c603abe93c8840c8a75436",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10639953": {
+      "at": "2026-12-31T20:10:23.306Z",
+      "contentHash": "a92fcba206f108de9cab2779afc159b849a911f0f3f87a214a9447a45af6363a",
+      "jdHash": "c9e39a95ce884993eda4c7d7521570f06f291d0856f50f4aba3cdcd5de24f172",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Sarvam AI:ashby:8b30dcf1-cfa4-46a8-b6be-eb67c314c094": {
+      "at": "2026-12-31T20:10:23.306Z",
+      "contentHash": "0ab132d079e0756cd871f687ee5da23b9c7e0ea48700c8d38059c943b13d6c98",
+      "jdHash": "15b0ff41e50ac0124190425cd40467adaa1607c52273a28d039dce86959a3254",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10634074": {
+      "at": "2026-12-31T20:10:23.306Z",
+      "contentHash": "78aa18a8d0d93100471b00f067072ba40510d32c48b8fc1e6b0057b384348817",
+      "jdHash": "191342a2c08bb2071b87e21a3bf1b7582a03b89cffc06b268daeaa4492ff7ad8",
+      "verdict": "stretch",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10634232": {
+      "at": "2026-12-31T20:10:23.306Z",
+      "contentHash": "cb0400ecfe5dcce2947f81a51517928d6ec8f193de486329cbde7c478ecc8d0f",
+      "jdHash": "827fc4201643e3efd94c50217ed3e4da3db8a61d2e42ac514ed191064ef19dc1",
+      "verdict": "match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10634314": {
+      "at": "2026-12-31T20:10:23.306Z",
+      "contentHash": "0e48649748b0d7850677110eef6451698909ab80c41a6c7c8bdecfc7d0e13315",
+      "jdHash": "a8d450c83e945910d29074b691c75156bd3df3200590b8f626211d974b6cdee4",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10634728": {
+      "at": "2026-12-31T20:10:23.306Z",
+      "contentHash": "54345c5b7cf0a51a1b4bbd397d5b7bf3dbe730ab441d402218ab7fb5f144e594",
+      "jdHash": "bba4f471d5e98d479c295516b8d72c2248dfa4fc8837571aa647f79998b73a2e",
+      "verdict": "stretch",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10628367": {
+      "at": "2026-12-31T20:10:23.306Z",
+      "contentHash": "fa76d96afcc7d7bff48d1431f58688acaa0a5bb6a724826f03849d07b255a976",
+      "jdHash": "0f96f2c2abb85c6f3e156ee68749283e9e1bff9a173b1b6f8f9679f065c42ddd",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10632506": {
+      "at": "2026-12-31T20:10:23.306Z",
+      "contentHash": "8b0c57872639cde6d087c080123602674c1303b8ba73b8ab8742477213be5280",
+      "jdHash": "b26f2d90b7c4260c6c5620ad15e3e73a41ec90e49f5255e8192828257a3febb7",
+      "verdict": "stretch",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
     }
   },
   "reposts": {
@@ -852,217 +952,227 @@
     "amazon|software development manager utr operator experience|bengaluru": "2026-12-31T11:31:41.641Z",
     "amazon|system development engineer amazon global logistics|hyderabad": "2026-12-31T11:31:41.641Z",
     "amazon|sdet embedded ssg|bengaluru": "2026-12-31T11:31:41.641Z",
-    "apple|software development engineer test|hyderabad": "2026-12-31T11:31:41.641Z"
+    "apple|software development engineer test|hyderabad": "2026-12-31T11:31:41.641Z",
+    "amazon|software dev engineer ii amazon freight|hyderabad": "2026-12-31T20:10:23.306Z",
+    "amazon|software development engineer ii smart commerce central seller fulfillment|bengaluru": "2026-12-31T20:10:23.306Z",
+    "amazon|business intel engineer ii gts field|hyderabad": "2026-12-31T20:10:23.306Z",
+    "amazon|applied scientist amazon core search|bengaluru": "2026-12-31T20:10:23.306Z",
+    "amazon|risk analyst relay product excellence|bengaluru": "2026-12-31T20:10:23.306Z",
+    "amazon|risk specialist inventory trust|bengaluru": "2026-12-31T20:10:23.306Z",
+    "amazon|senior risk manager regulatory intelligence safety compliance risc|bengaluru": "2026-12-31T20:10:23.306Z",
+    "sarvam ai|sales corporate accounts|bengaluru": "2026-12-31T20:10:23.306Z",
+    "amazon|senior risk manager fraud investigations recovery enforcement fire|hyderabad": "2026-12-31T20:10:23.306Z",
+    "amazon|senior software development engineer prime video offers expansion|bengaluru": "2026-12-31T20:10:23.306Z"
   },
   "health": {
     "Stripe": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 717
     },
     "Databricks": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
-      "jobs": 684
+      "jobs": 683
     },
     "Airbnb": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 197
     },
     "Rubrik": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
-      "jobs": 235
+      "jobs": 239
     },
     "Tower Research Capital": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 87
     },
     "Glean": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 112
     },
     "WorldQuant": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 79
     },
     "Groww": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 9
     },
     "Slice": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 5
     },
     "Spotify": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 0
     },
     "CRED": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 12
     },
     "Meesho": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 61
     },
     "Zeta": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 31
     },
     "Mindtickle": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 16
     },
     "Freshworks": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 0
     },
     "Notion": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 174
     },
     "Sarvam AI": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 48
     },
     "Atlan": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 6
     },
     "Salesforce": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 40
     },
     "Amazon": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 400
     },
     "Atlassian": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 0
     },
     "Google": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 20
     },
     "Microsoft": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "parse_failed",
       "jobs": 0,
       "note": "jobs.careers.microsoft.com renders jobs client-side (Eightfold); no server-side job data. Needs a headless browser."
     },
     "Meta": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "parse_failed",
       "jobs": 0,
       "note": "metacareers.com serves a JS shell and its GraphQL API rejects non-browser clients. Needs a headless browser."
     },
     "Uber": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "parse_failed",
       "jobs": 0,
       "note": "uber.com/careers is behind a Cloudflare challenge (403). Needs a headless browser or a proxy."
     },
     "DE Shaw": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 456
     },
     "Apple": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 209
     },
     "LinkedIn": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "unsupported",
       "jobs": 0,
       "note": "no public jobs API; guest search HTML returned 429 on pagination — needs a headless browser or licensed API"
     },
     "Postman": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 49
     },
     "Rippling": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 423
     },
     "Nutanix": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
-      "jobs": 117
+      "jobs": 118
     },
     "Zomato": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "unsupported",
       "jobs": 0,
       "note": "Eternal's careers page has no server-side openings feed; the old SmartRecruiters board (Zomato1) only has stale 2016 postings"
     },
     "Emergent": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 22
     },
     "Wayfair": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
-      "jobs": 406
+      "jobs": 407
     },
     "EightfoldAI": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 32
     },
     "LG Ad Solutions": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 15
     },
     "Graviton": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 16
     },
     "NK Securities": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 16
     },
     "Alphagrep": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 14
     },
     "Kivi Capital": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "unsupported",
       "jobs": 0,
       "note": "static join.html lists 2 generic roles linking to PDF JDs (email apply); no ATS or structured feed"
     },
     "SquarePoint": {
-      "at": "2026-12-31T11:31:41.641Z",
+      "at": "2026-12-31T20:10:23.306Z",
       "status": "ok",
       "jobs": 84
     }
@@ -1094,8 +1204,17 @@
       "newPostings": 4404,
       "alerted": 5,
       "llmCalls": 21
+    },
+    {
+      "runId": "run-20261231201023",
+      "at": "2026-12-31T20:13:55.383Z",
+      "status": "degraded",
+      "postingsSeen": 4797,
+      "newPostings": 4391,
+      "alerted": 4,
+      "llmCalls": 19
     }
   ],
-  "lastAlertAt": "2026-12-31T11:31:41.641Z",
-  "lastRunAt": "2026-12-31T11:33:57.186Z"
+  "lastAlertAt": "2026-12-31T20:10:23.306Z",
+  "lastRunAt": "2026-12-31T20:13:55.383Z"
 }
