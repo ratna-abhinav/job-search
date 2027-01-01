@@ -202,6 +202,26 @@
       "at": "2027-01-01T11:48:21.445Z",
       "verdict": "stretch",
       "score": 30
+    },
+    "Amazon:amazon:10632953": {
+      "at": "2027-01-01T20:25:59.862Z",
+      "verdict": "match",
+      "score": 75
+    },
+    "Amazon:amazon:10633235": {
+      "at": "2027-01-01T20:25:59.862Z",
+      "verdict": "stretch",
+      "score": 60
+    },
+    "Amazon:amazon:10633440": {
+      "at": "2027-01-01T20:25:59.862Z",
+      "verdict": "stretch",
+      "score": 58
+    },
+    "Amazon:amazon:10633418": {
+      "at": "2027-01-01T20:25:59.862Z",
+      "verdict": "stretch",
+      "score": 55
     }
   },
   "evaluated": {
@@ -1012,6 +1032,62 @@
       "verdict": "stretch",
       "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
       "promptVersion": "eval-v1"
+    },
+    "Apple:apple:200701556": {
+      "at": "2027-01-01T20:25:59.862Z",
+      "contentHash": "223161dd6de230706101e046f03873b90b239790dc0abd8eb02f037ec8afc380",
+      "jdHash": "ca3cc3c6012730f08635990b2f1a549e4634990b5aa8d1dff1be8c1c0ed31308",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10634368": {
+      "at": "2027-01-01T20:25:59.862Z",
+      "contentHash": "5efc8737955e96f1bf93264b2714607caf1c727c472f4139c81163e42a19f815",
+      "jdHash": "bf7f37a2bf9b5713fbf3d4ab2a2aef216fcc940412243b392dc94e135bb9189a",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10632953": {
+      "at": "2027-01-01T20:25:59.862Z",
+      "contentHash": "52caf028626ecd07a503efb9e61f68b93c994fd0ce99a7bd899e87f8abb1160b",
+      "jdHash": "aac8a8c3ee55a059922895b4d7f1e12d64a72fa39d59427c3c67ae11ca852acf",
+      "verdict": "match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10633150": {
+      "at": "2027-01-01T20:25:59.862Z",
+      "contentHash": "fa3cc28190cb6f80419b0c9ef491d04bb0e405f9500291bf52889f1733fead6a",
+      "jdHash": "b54aa9e59a5b131004437157df2233cd7d22d37e05f90559b41bbc8d4de64713",
+      "verdict": "no_match",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10633235": {
+      "at": "2027-01-01T20:25:59.862Z",
+      "contentHash": "97bd15eac64a2cd2b596d8315f72c0e4bb92a69ad5d411123c060ab3e825e0c7",
+      "jdHash": "3b870029a95b241a512cc0bfa80902fdf45e0c842bb86c5db6cf9575f5851942",
+      "verdict": "stretch",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10633418": {
+      "at": "2027-01-01T20:25:59.862Z",
+      "contentHash": "e81ee342e98e54139d868ea7fecc0cd2a53fff92f1e15fb7f7c00f35329ebb6e",
+      "jdHash": "10cbc80a106512714e8effccbc7083b26e3296abddb49c63aca6761e788d1470",
+      "verdict": "stretch",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
+    },
+    "Amazon:amazon:10633440": {
+      "at": "2027-01-01T20:25:59.862Z",
+      "contentHash": "b424278c655599d7bcc572c9ec8cfa91ed752df96a716545f0a4b307595431e5",
+      "jdHash": "8cc67ec8a19bf9b5c99dc56efff417f7d81be2ad514c5f9db1f6339dabee700a",
+      "verdict": "stretch",
+      "profileHash": "98ad844e05ef714b44e155d51736ae54f4b7e794e7131484d0d1b1fcacb9728a",
+      "promptVersion": "eval-v1"
     }
   },
   "reposts": {
@@ -1090,217 +1166,224 @@
     "amazon|software development manager 3p pricing|bengaluru": "2027-01-01T11:48:21.445Z",
     "amazon|software development manager iii wwrr rwa team|hyderabad": "2027-01-01T11:48:21.445Z",
     "amazon|sr program manager ww fba|bengaluru": "2027-01-01T11:48:21.445Z",
-    "amazon|principal program manager fba capacity and inventory planning|bengaluru": "2027-01-01T11:48:21.445Z"
+    "amazon|principal program manager fba capacity and inventory planning|bengaluru": "2027-01-01T11:48:21.445Z",
+    "amazon|front end engineer ii transportation financial system|hyderabad": "2027-01-01T20:25:59.862Z",
+    "amazon|machine learning engineer ii amazon freight|gurugram": "2027-01-01T20:25:59.862Z",
+    "amazon|data engineer ii amazon freight|gurugram": "2027-01-01T20:25:59.862Z",
+    "amazon|software development engineer alexa endpoint experiences|pune": "2027-01-01T20:25:59.862Z",
+    "apple|engineering manager apple ads|hyderabad": "2027-01-01T20:25:59.862Z",
+    "amazon|dco tech bom north dco|mumbai": "2027-01-01T20:25:59.862Z",
+    "amazon|program manager ii in relay ops apex in relay operations|hyderabad": "2027-01-01T20:25:59.862Z"
   },
   "health": {
     "Stripe": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 717
     },
     "Databricks": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 683
     },
     "Airbnb": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 197
     },
     "Rubrik": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 239
     },
     "Tower Research Capital": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 86
     },
     "Glean": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 111
     },
     "WorldQuant": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 79
     },
     "Groww": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 9
     },
     "Slice": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 5
     },
     "Spotify": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 0
     },
     "CRED": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 12
     },
     "Meesho": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 61
     },
     "Zeta": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 31
     },
     "Mindtickle": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 16
     },
     "Freshworks": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 0
     },
     "Notion": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 174
     },
     "Sarvam AI": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 48
     },
     "Atlan": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 6
     },
     "Salesforce": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 40
     },
     "Amazon": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 400
     },
     "Atlassian": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 0
     },
     "Google": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 20
     },
     "Microsoft": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "parse_failed",
       "jobs": 0,
       "note": "jobs.careers.microsoft.com renders jobs client-side (Eightfold); no server-side job data. Needs a headless browser."
     },
     "Meta": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "parse_failed",
       "jobs": 0,
       "note": "metacareers.com serves a JS shell and its GraphQL API rejects non-browser clients. Needs a headless browser."
     },
     "Uber": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "parse_failed",
       "jobs": 0,
       "note": "uber.com/careers is behind a Cloudflare challenge (403). Needs a headless browser or a proxy."
     },
     "DE Shaw": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 456
     },
     "Apple": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 214
     },
     "LinkedIn": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "unsupported",
       "jobs": 0,
       "note": "no public jobs API; guest search HTML returned 429 on pagination — needs a headless browser or licensed API"
     },
     "Postman": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 49
     },
     "Rippling": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 423
     },
     "Nutanix": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 118
     },
     "Zomato": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "unsupported",
       "jobs": 0,
       "note": "Eternal's careers page has no server-side openings feed; the old SmartRecruiters board (Zomato1) only has stale 2016 postings"
     },
     "Emergent": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 22
     },
     "Wayfair": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "http_error",
       "jobs": 0
     },
     "EightfoldAI": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 32
     },
     "LG Ad Solutions": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 15
     },
     "Graviton": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 16
     },
     "NK Securities": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 16
     },
     "Alphagrep": {
-      "at": "2027-01-01T11:48:21.445Z",
-      "status": "ok",
-      "jobs": 14
+      "at": "2027-01-01T20:25:59.862Z",
+      "status": "network_error",
+      "jobs": 0
     },
     "Kivi Capital": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "unsupported",
       "jobs": 0,
       "note": "static join.html lists 2 generic roles linking to PDF JDs (email apply); no ATS or structured feed"
     },
     "SquarePoint": {
-      "at": "2027-01-01T11:48:21.445Z",
+      "at": "2027-01-01T20:25:59.862Z",
       "status": "ok",
       "jobs": 84
     }
@@ -1350,8 +1433,17 @@
       "newPostings": 3983,
       "alerted": 4,
       "llmCalls": 20
+    },
+    {
+      "runId": "run-20270101202559",
+      "at": "2027-01-01T20:30:56.371Z",
+      "status": "degraded",
+      "postingsSeen": 4379,
+      "newPostings": 3959,
+      "alerted": 4,
+      "llmCalls": 19
     }
   ],
-  "lastAlertAt": "2027-01-01T11:48:21.445Z",
-  "lastRunAt": "2027-01-01T11:50:40.080Z"
+  "lastAlertAt": "2027-01-01T20:25:59.862Z",
+  "lastRunAt": "2027-01-01T20:30:56.371Z"
 }
